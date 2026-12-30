@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playbook de Marketing Connectabil</title>
+<meta name="claude:search" content="Playbook interno de marketing da Connectabil, no estilo Notion, com menu lateral e abas por tema. Reúne passo a passo de campanhas Meta Ads com prints do Gerenciador, disparo de e-mail com prints, brandbook com logos e cores, guia da GlórIA, ICPs, onepage com QR Code, carteira de clientes por responsável no RD CRM, regras do RD Station e acessos editáveis. Wiki, manual de processos, base de conhecimento do time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0E0A1C);--side:light-dark(#F7F6FA,#140F26);--ink:light-dark(#150F29,#F1EFF7);--mut:light-dark(#5E5873,#A9A3BC);--line:light-dark(#E7E4EE,#2A2342);--soft:light-dark(#F7F6FA,#1A1430);--g:#07C86F;--gt:light-dark(#05854A,#2BE592);--gs:light-dark(#E4F8EE,#0F3324);--p:light-dark(#610DAB,#C79BF5);--ps:light-dark(#F1E8FA,#2A1747);--w:light-dark(#8A5A00,#F2C85B);--ws:light-dark(#FFF4D6,#3A2C08);--r:light-dark(#B3261E,#FF8A80);--rs:light-dark(#FDECEA,#3B1512);--navy:#150F29}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--gt)}h1,h2,h3{line-height:1.15;margin:0}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid var(--g);outline-offset:2px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:600;font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.app{display:grid;grid-template-columns:272px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);border-right:1px solid var(--line);position:sticky;top:0;height:100vh;overflow-y:auto;padding:18px 12px 28px}
+.brand{display:flex;align-items:center;gap:10px;padding:6px 10px 14px}
+.brand img{height:22px;width:auto}
+.brand .lg-d{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .lg-l{display:none}:root:not([data-theme=light]) .brand .lg-d{display:block}}
+:root[data-theme=dark] .brand .lg-l{display:none}:root[data-theme=dark] .brand .lg-d{display:block}
+#q{width:100%;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-bottom:14px}
+.ng{margin-bottom:14px}.ng p{font-size:12px;font-weight:700;color:var(--mut);margin:0 10px 4px}
+nav a{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:7px;color:var(--ink);text-decoration:none;font-weight:500;font-size:14.5px;min-height:38px}
+nav a:hover{background:light-dark(#EDEBF3,#211A3A)}
+nav a.on{background:var(--gs);color:var(--gt);font-weight:700}
+.ic{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sfoot{margin:18px 10px 0;font-size:12px;color:var(--mut)}
+.sfoot b{display:block;color:var(--ink);font-size:12.5px}
+.top{display:none}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}aside{position:fixed;inset:0 auto 0 0;width:86%;max-width:320px;z-index:30;transform:translateX(-105%);transition:transform .2s}aside.open{transform:none;box-shadow:0 0 0 100vmax rgba(0,0,0,.35)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.top button{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:8px 14px;font-weight:600;min-height:44px}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-meta" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-leads" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></symbol>
+<symbol id="i-brand" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3"/><circle cx="12" cy="7.5" r="1.3"/><circle cx="15.5" cy="10" r="1.3"/><path d="M12 21a3 3 0 0 1 0-6h2"/></symbol>
+<symbol id="i-gloria" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M18 3l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></symbol>
+<symbol id="i-social" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></symbol>
+<symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></symbol>
+<symbol id="i-funnel" viewBox="0 0 24 24"><path d="M4 5h16l-6 8v6l-4-2v-4z"/></symbol>
+<symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h4a2 2 0 0 1 2 2v7M18 9V6M16 7l2-2 2 2"/></symbol>
+<symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></symbol>
+</svg>
+<div class="app">
+<aside id="side">
+  <div class="brand"><img class="lg-l" src="assets/logo-principal-fundo-claro.png" alt="Connectabil"><img class="lg-d" src="assets/logo-principal-fundo-escuro.png" alt="Connectabil"></div>
+  <input id="q" type="search" placeholder="Buscar no playbook" aria-label="Buscar no playbook">
+  <nav id="nav" aria-label="Seções do playbook">
+    <div class="ng"><p>Visão geral</p>
+      <a href="#inicio" data-k="inicio menu diretrizes"><svg class="ic"><use href="#i-home"/></svg>Início</a></div>
+    <div class="ng"><p>Aquisição</p>
+      <a href="#meta-ads" data-k="meta ads campanhas facebook instagram anúncio gerenciador conjunto ativar segmentação criativo copy"><svg class="ic"><use href="#i-meta"/></svg>Campanhas Meta Ads</a>
+      <a href="#email" data-k="email e-mail disparo disparador connectabil mail lista importar"><svg class="ic"><use href="#i-mail"/></svg>Disparo de e-mail</a>
+      <a href="#leads" data-k="conectores aquisição leads prospecção apollo mailerfind vagas abertas catho indeed infojobs varredura"><svg class="ic"><use href="#i-leads"/></svg>Aquisição de leads</a></div>
+    <div class="ng"><p>Marca</p>
+      <a href="#brandbook" data-k="brandbook marca logo cores hex tipografia fonte manual identidade visual"><svg class="ic"><use href="#i-brand"/></svg>Brandbook</a>
+      <a href="#gloria" data-k="glória gloria avatar heygen chatgpt foto vídeo persona ia"><svg class="ic"><use href="#i-gloria"/></svg>Guia da GlórIA</a>
+      <a href="#onepage" data-k="onepage one page site qr code qrcode arte"><svg class="ic"><use href="#i-qr"/></svg>Onepage e QR Code</a>
+      <a href="#social" data-k="redes sociais instagram cronograma dashboard vitória linkedin painel"><svg class="ic"><use href="#i-social"/></svg>Redes sociais e painéis</a></div>
+    <div class="ng"><p>Estratégia</p>
+      <a href="#icps" data-k="icp icps b2b b2c persona subperfil anti-icp fit score cliente ideal"><svg class="ic"><use href="#i-target"/></svg>ICPs B2B e B2C</a>
+      <a href="#carteiras" data-k="carteira clientes vanuza thalita rd crm responsável dona empresas histórico"><svg class="ic"><use href="#i-wallet"/></svg>Carteira de clientes</a></div>
+    <div class="ng"><p>Operação</p>
+      <a href="#automacao" data-k="automação automacao make supabase leads meta ads rodízio roleta fluxo webhook formulário respostas e-mail resend contato descadastro"><svg class="ic"><use href="#i-flow"/></svg>Automação de leads</a>
+      <a href="#faturamento" data-k="faturamento solicitação cobrança financeiro cnpj abertura shortlist vaga transacional planilha base de dados"><svg class="ic"><use href="#i-bill"/></svg>Solicitação de faturamento</a>
+      <a href="#rd" data-k="rd station crm fwp follow-up anotação motivo de perda origem lead roleta funil"><svg class="ic"><use href="#i-funnel"/></svg>Regras do RD Station</a>
+      <a href="#acessos" data-k="acessos login senha canva prezi brevo zap contábil respondi adobe stock linked helper instagram fornecedores"><svg class="ic"><use href="#i-key"/></svg>Acessos</a></div>
+  </nav>
+  <p class="sfoot"><b>Última atualização geral: 30/12/2026</b>Uso interno · Marketing Connectabil</p>
+</aside>
+<div>
+<div class="top brand"><span><img class="lg-l" src="assets/logo-principal-fundo-claro.png" alt="Connectabil"><img class="lg-d" src="assets/logo-principal-fundo-escuro.png" alt="Connectabil"></span><button id="menu" aria-expanded="false" aria-controls="side">Menu</button></div>
+<style>
+main{max-width:1060px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 96px}
+.pg{display:none}.pg.on{display:block}
+.cover{margin:0 calc(-1*clamp(16px,4vw,48px));height:150px;background:var(--navy);position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;right:-30px;top:-60px;width:270px;height:270px;border-radius:50%;border:44px solid rgba(255,255,255,.08);border-right-color:transparent;transform:rotate(45deg)}
+.cover::before{content:"";position:absolute;right:58px;top:24px;width:46px;height:46px;border-radius:50%;background:var(--g)}
+.cover.pu{background:linear-gradient(120deg,#150F29 55%,#3a1270)}
+.ph{padding:28px 0 8px}
+.ph h1{font-size:clamp(30px,4.4vw,44px);font-weight:800;letter-spacing:-.02em}
+.ph p{color:var(--mut);font-size:17px;max-width:68ch;margin:10px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--mut);border:1px solid var(--line)}
+.chip.g{background:var(--gs);color:var(--gt);border-color:transparent}.chip.p{background:var(--ps);color:var(--p);border-color:transparent}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 6px;padding:12px 0;border-block:1px solid var(--line)}
+.toc a{font-size:13.5px;font-weight:600;color:var(--mut);text-decoration:none;padding:5px 10px;border-radius:6px}
+.toc a:hover{background:var(--soft);color:var(--ink)}
+h2{font-size:24px;font-weight:800;letter-spacing:-.01em;margin:44px 0 12px;scroll-margin-top:80px}
+h3{font-size:17px;font-weight:700;margin:26px 0 8px}
+p{margin:8px 0}ul,ol{padding-left:22px}li{margin:4px 0}
+.lead{font-size:16.5px;max-width:72ch}
+.callout{display:flex;gap:12px;padding:14px 16px;border-radius:10px;background:var(--soft);margin:14px 0}
+.callout b.i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:14px;color:#fff;background:var(--mut)}
+.callout.ok{background:var(--gs)}.callout.ok b.i{background:var(--gt)}
+.callout.warn{background:var(--ws)}.callout.warn b.i{background:var(--w)}
+.callout.no{background:var(--rs)}.callout.no b.i{background:var(--r)}
+.callout.pu{background:var(--ps)}.callout.pu b.i{background:var(--p)}
+.callout p{margin:2px 0}
+.steps{list-style:none;padding:0;margin:14px 0;counter-reset:s}
+.steps>li{counter-increment:s;position:relative;padding:0 0 18px 48px;margin:0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px}
+.steps>li::after{content:"";position:absolute;left:15.5px;top:36px;bottom:4px;width:1px;background:var(--line)}
+.steps>li:last-child::after{display:none}
+.steps b.t{display:block;font-size:16px;margin:4px 0 2px}
+.steps p,.steps ul{margin:4px 0;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:4px 0;color:var(--mut);font-size:14.5px}
+a.card{text-decoration:none;color:var(--ink);display:block;transition:border-color .15s}
+a.card:hover{border-color:var(--g)}
+.card .k{font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:14px 0}
+.do,.dont{border-radius:12px;padding:16px 18px}
+.do{background:var(--gs)}.dont{background:var(--rs)}
+.do h3,.dont h3{margin:0 0 6px}.do h3{color:var(--gt)}.dont h3{color:var(--r)}
+.do ul,.dont ul{margin:0;padding-left:20px}
+.tw{border:1px solid var(--line);border-radius:10px;margin:14px 0;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:700;font-size:12.5px;color:var(--mut);background:var(--soft);padding:9px 12px;border-bottom:1px solid var(--line)}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+details{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--bg)}
+summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;align-items:center;gap:10px;min-height:44px}
+summary::before{content:"›";font-size:20px;line-height:1;transition:transform .15s;color:var(--mut)}
+details[open] summary::before{transform:rotate(90deg)}
+summary::-webkit-details-marker{display:none}
+details>div{padding:0 16px 14px}
+.code{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px;margin:12px 0;white-space:pre-wrap;font-size:14px;line-height:1.55}
+.cp{border:1px solid var(--line);background:var(--bg);border-radius:7px;padding:5px 10px;font-size:12.5px;font-weight:700;min-height:32px}
+.cp:hover{border-color:var(--g)}
+.code .cp{position:absolute;top:8px;right:8px}
+.code .tx{display:block;padding-right:70px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-weight:700;text-decoration:none;min-height:44px;font-size:14.5px}
+:root[data-theme=dark] .btn{background:var(--g);color:#150F29}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{background:var(--g);color:#150F29}}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hr{height:1px;background:var(--line);margin:32px 0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--navy);color:#fff;padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;transition:.2s;pointer-events:none;z-index:50}
+#toast.on{opacity:1;transform:translateX(-50%)}
+</style><style>
+.shot{margin:12px 0 4px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--soft)}
+.shot img{display:block;width:100%;height:auto;cursor:zoom-in}
+.shot figcaption{font-size:13px;color:var(--mut);padding:8px 12px;border-top:1px solid var(--line);background:var(--bg)}
+#lb{position:fixed;inset:0;background:rgba(10,7,20,.86);z-index:60;display:grid;place-items:center;padding:16px;cursor:zoom-out}
+#lb[hidden]{display:none}#lb img{max-width:100%;max-height:100%;border-radius:10px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.tri div{border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13.5px;color:var(--mut);position:relative}
+.tri b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:600px){.tri{grid-template-columns:1fr}}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0 14px}
+.fg label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.fg .full{grid-column:1/-1}
+.fg input,.fg select{font-size:16px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:42px;font-weight:500}
+.dbmsg{font-size:13px;color:var(--r);margin:8px 0 0}.dbmsg:empty{display:none}
+.lgo{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;flex:none;color:#fff;font-weight:800;font-size:15px;letter-spacing:-.02em}
+.lgo svg{width:24px;height:24px}
+.vend{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:14px 0}
+.vc{display:flex;gap:14px;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.vc b{display:block;font-size:15.5px}.vc small{color:var(--mut);font-size:12.5px;font-weight:600}.vc p{margin:4px 0 8px;font-size:14px;color:var(--mut)}
+.acc{display:grid;gap:10px;margin:16px 0}
+.ac{display:grid;grid-template-columns:44px minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1.5fr);gap:14px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.ac h3{margin:0;font-size:16px}.ac small{display:block;color:var(--mut);font-size:12.5px}
+.ac .f{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.ac .f span{font-size:14px;overflow-wrap:anywhere}
+.ac .pw{font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em}
+@media(max-width:860px){.ac{grid-template-columns:44px minmax(0,1fr)}.ac .f{grid-column:2}}
+</style>
+<main>
+<!-- ============ INÍCIO ============ -->
+<section class="pg" id="p-inicio">
+  <style>
+  .band{margin:0 calc(-1*clamp(16px,4vw,48px));background:var(--navy);color:#fff;padding:40px clamp(16px,4vw,48px) 34px;position:relative;overflow:hidden}
+  .band::after{content:"";position:absolute;right:-40px;top:-80px;width:300px;height:300px;border-radius:50%;border:48px solid rgba(255,255,255,.07);border-right-color:transparent;transform:rotate(45deg)}
+  .band::before{content:"";position:absolute;right:64px;top:30px;width:44px;height:44px;border-radius:50%;background:var(--g)}
+  .band small{font-size:13px;font-weight:600;color:#B8B2CC}
+  .band h1{font-size:clamp(32px,4.6vw,46px);font-weight:800;letter-spacing:-.02em;margin:8px 0 10px;color:#fff}
+  .band p{color:#D6D2E3;max-width:62ch;margin:0;font-size:16.5px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:14px;color:#B8B2CC;position:relative;z-index:1}
+  .facts b{color:#fff;display:block;font-size:15px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}
+  .tile{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);background:var(--bg);transition:border-color .15s,transform .15s}
+  .tile:hover{border-color:var(--g);transform:translateY(-2px)}
+  .tile .ti{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--gs);color:var(--gt)}
+  .tile .ti.p{background:var(--ps);color:var(--p)}.tile .ti.n{background:light-dark(#E9E7F0,#2A2342);color:var(--ink)}
+  .tile .ti svg{width:24px;height:24px}
+  .tile b{font-size:16px}.tile span{font-size:13.5px;color:var(--mut);line-height:1.45}
+  .grp{font-size:12.5px;font-weight:700;color:var(--mut);margin:26px 0 0}
+  .rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin:14px 0;padding:0;list-style:none}
+  .rules li{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0;font-size:14.5px;border-left:4px solid var(--g)}
+  .rules li b{display:block}
+  </style>
+  <div class="band">
+    <small>Marketing · Connectabil</small>
+    <h1>Playbook de Marketing</h1>
+    <p>Guia de processos, diretrizes e ferramentas do time de Marketing. Serve de direcionador para o time executar campanhas, peças e rotinas com o mesmo padrão.</p>
+    <div class="facts"><span><b>30/12/2026</b>Última atualização geral</span><span><b>Coordenação de Growth</b>Responsável pelo conteúdo</span><span><b>Uso interno</b>Não compartilhar fora da Connectabil</span></div>
+  </div>
+
+  <h2>Seções</h2>
+  <p class="grp">Aquisição</p>
+  <div class="tiles">
+    <a class="tile" href="#meta-ads"><span class="ti"><svg class="ic"><use href="#i-meta"/></svg></span><b>Campanhas Meta Ads</b><span>Estrutura, ativação no Gerenciador, públicos, criativos e copy.</span></a>
+    <a class="tile" href="#email"><span class="ti"><svg class="ic"><use href="#i-mail"/></svg></span><b>Disparo de e-mail</b><span>Passo a passo no Connectabil Mail, com prints.</span></a>
+    <a class="tile" href="#leads"><span class="ti"><svg class="ic"><use href="#i-leads"/></svg></span><b>Aquisição de leads</b><span>Conectores e varredura de empresas com vagas abertas.</span></a>
+  </div>
+  <p class="grp">Marca</p>
+  <div class="tiles">
+    <a class="tile" href="#brandbook"><span class="ti p"><svg class="ic"><use href="#i-brand"/></svg></span><b>Brandbook</b><span>Logos, cores, tipografia e uso correto da marca.</span></a>
+    <a class="tile" href="#gloria"><span class="ti p"><svg class="ic"><use href="#i-gloria"/></svg></span><b>Guia da GlórIA</b><span>Visual, produção de fotos e vídeos, faz e não faz.</span></a>
+    <a class="tile" href="#onepage"><span class="ti p"><svg class="ic"><use href="#i-qr"/></svg></span><b>Onepage e QR Code</b><span>Página institucional e arte com QR Code para divulgar.</span></a>
+    <a class="tile" href="#social"><span class="ti p"><svg class="ic"><use href="#i-social"/></svg></span><b>Redes sociais e painéis</b><span>Perfis, cronogramas e dashboards.</span></a>
+  </div>
+  <p class="grp">Estratégia e operação</p>
+  <div class="tiles">
+    <a class="tile" href="#icps"><span class="ti n"><svg class="ic"><use href="#i-target"/></svg></span><b>ICPs B2B e B2C</b><span>Perfis de cliente ideal, fit e mensagem.</span></a>
+    <a class="tile" href="#carteiras"><span class="ti n"><svg class="ic"><use href="#i-wallet"/></svg></span><b>Carteira de clientes</b><span>Empresas por responsável no RD CRM.</span></a>
+    <a class="tile" href="#automacao"><span class="ti n"><svg class="ic"><use href="#i-flow"/></svg></span><b>Automação de leads</b><span>Meta Ads e LP no RD, rodízio, avisos e ROLETA.</span></a>
+    <a class="tile" href="#faturamento"><span class="ti n"><svg class="ic"><use href="#i-bill"/></svg></span><b>Solicitação de faturamento</b><span>Cadastro, registro da venda e pedido de cobrança ao Financeiro.</span></a>
+    <a class="tile" href="#rd"><span class="ti n"><svg class="ic"><use href="#i-funnel"/></svg></span><b>Regras do RD Station</b><span>FWP, anotações, motivos de perda e origens.</span></a>
+    <a class="tile" href="#acessos"><span class="ti n"><svg class="ic"><use href="#i-key"/></svg></span><b>Acessos</b><span>Ferramentas e fornecedores do marketing.</span></a>
+  </div>
+
+  <h2>Diretrizes essenciais</h2>
+  <ul class="rules">
+    <li><b>Campanhas B2B só na conta "Saldo via Boleto"</b>A conta "Connectabil - SaaS" é exclusiva para B2C.</li>
+    <li><b>Região Core apenas na segmentação</b>SP, RJ e MG não aparecem em criativos.</li>
+    <li><b>Públicos B2B sem candidatos</b>E-mails e anúncios B2B usam somente bases de clientes.</li>
+    <li><b>E-mail assinado pela Equipe Connectabil</b>Dias úteis, 08h–08h30 ou 13h–14h, até 2 envios por dia por contato.</li>
+    <li><b>GlórIA é "nossa tecnologia"</b>Sempre com roupas nas cores da marca.</li>
+    <li><b>Todo lead com origem no RD</b>Origem, telefone com DDD e produto de interesse são obrigatórios.</li>
+    <li><b>Contato oficial</b>contato@connectabil.com e WhatsApp (11) 96138-1052.</li>
+    <li><b>Brandbook como referência</b>Prevalece sobre qualquer tendência de design.</li>
+  </ul>
+</section>
+
+<!-- ============ META ADS ============ -->
+<section class="pg" id="p-meta-ads">
+  <div class="cover"></div>
+  <div class="ph"><h1>Campanhas Meta Ads</h1><p>Como estruturar uma campanha do zero, com os públicos que já usamos, o racional dos criativos e copys prontas para a nossa ICP.</p>
+  <div class="meta"><span class="chip g">Aquisição</span><span class="chip">Facebook + Instagram</span><span class="chip">Histórico até dez/2026</span></div></div>
+  <div class="toc"><a href="#ma-regras">Regras</a><a href="#ma-passo">Passo a passo</a><a href="#ma-ger">No Gerenciador</a><a href="#ma-nomes">Nomenclatura</a><a href="#ma-publicos">Segmentações</a><a href="#ma-hist">Histórico</a><a href="#ma-criativo">Criativos</a><a href="#ma-copy">Copys</a><a href="#ma-check">Checklist</a></div>
+
+  <h2 id="ma-regras">Regras antes de começar</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Conta de anúncio</th><th>Para quê</th><th>Regra</th></tr></thead><tbody>
+    <tr><td><b>Connectabil - Saldo via Boleto</b></td><td>Todas as campanhas B2B (escritórios, empresários, RH)</td><td>Único lugar para criar ou ativar anúncio B2B novo</td></tr>
+    <tr><td><b>Connectabil - SaaS</b></td><td>Campanhas B2C (profissionais, candidatos, eventos de carreira)</td><td>Nunca criar B2B aqui, para não conflitar públicos</td></tr>
+  </tbody></table></div>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Região Core (SP, RJ e MG) é só segmentação.</b> O cliente não precisa saber do foco regional: nenhum texto, imagem ou vídeo menciona os estados.</p></div></div>
+  <div class="callout no"><b class="i">×</b><div><p><b>Campanha B2B sempre exclui a base de candidatos.</b> Já tivemos anúncio para empresário alcançando quem busca emprego, e isso encarece o lead B2B.</p></div></div>
+
+  <h2 id="ma-passo">Passo a passo da campanha</h2>
+  <ol class="steps">
+    <li><b class="t">Defina ICP, oferta e destino do lead</b><p>B2B ou B2C? Qual produto (Assessoria Recruta100/RecrutaSim+, Banco de Talentos, pesquisa, evento)? Para onde vai o lead: formulário nativo, landing page ou WhatsApp (11) 96138-1052.</p></li>
+    <li><b class="t">Escolha a conta certa</b><p>B2B em "Saldo via Boleto". B2C em "SaaS". Confira antes de clicar em Criar.</p></li>
+    <li><b class="t">Escolha o objetivo</b><ul><li><b>Leads</b>: captação com formulário ou cadastro no site (padrão da maioria das campanhas).</li><li><b>Tráfego</b>: levar para LP ou conteúdo (pesquisa de mercado, aquecimento).</li><li><b>Vendas</b>: só com pixel e evento de compra configurados.</li></ul></li>
+    <li><b class="t">Monte os conjuntos por temperatura</b><p>Um conjunto por público: Frio, Quente/remarketing e Lookalike. Veja a tabela de <a href="#ma-publicos">segmentações</a>.</p></li>
+    <li><b class="t">Suba de 3 a 5 criativos por conjunto</b><p>Varie o ângulo (dor, especialização, prova, oferta), não só a cor. Formatos 1080×1350 (feed) e 1080×1920 (stories e reels).</p></li>
+    <li><b class="t">Escreva a copy pela ICP</b><p>Use os modelos de <a href="#ma-copy">copy</a>. B2B fala de operação e prazo; B2C fala de vaga concreta e carreira.</p></li>
+    <li><b class="t">Configure formulário ou LP e a entrada no RD</b><ul><li>Formulário Meta e LP Banco de Talentos: o lead entra sozinho no funil <b>Sales › Entrada</b>, fonte <b>Meta Ads</b>, com a vendedora definida pela automação. Veja <a href="#automacao">Automação de leads</a>.</li><li>Formulário novo: confira se ele está incluído no webhook do Make antes de ativar a campanha.</li></ul></li>
+    <li><b class="t">Defina orçamento e deixe aprender</b><p>Comece com orçamento diário por conjunto e não mexa por 5 a 7 dias (fase de aprendizado). Ajustes grandes reiniciam o aprendizado.</p></li>
+    <li><b class="t">Acompanhe e otimize</b><p>Olhe CPL, CTR, CPC e frequência no Dashboard Comercial (aba Marketing · Meta Ads). Pause criativo com CTR abaixo de 1% depois de ~1.000 impressões e escale o que estiver abaixo do CPL de referência.</p></li>
+    <li><b class="t">Feche o ciclo com vendas</b><p>Confira se os leads chegaram ao RD com origem preenchida e acompanhe quantos viraram reunião e venda. Lead barato que não vira conversa não é lead bom.</p></li>
+  </ol>
+
+    <h2 id="ma-ger">No Gerenciador de Anúncios</h2>
+  <p>Campanha, conjunto de anúncios e anúncio funcionam em cascata: o anúncio só veicula se o conjunto e a campanha também estiverem ativos.</p>
+  <div class="tri"><div><b>Campanha</b>Objetivo e orçamento geral</div><div><b>Conjunto de anúncios</b>Público, posicionamento e orçamento</div><div><b>Anúncio</b>Criativo, copy e destino</div></div>
+  <ol class="steps">
+    <li><b class="t">Selecione a conta certa</b><p>No seletor do topo, abra o portfólio Connectabil e escolha <b>Connectabil - Saldo via Boleto</b> para B2B ou <b>Connectabil - SaaS</b> para B2C.</p>
+      <figure class="shot"><img src="assets/prints/ma-1-conta.jpg" alt="Seletor de conta de anúncios no Gerenciador" loading="lazy"><figcaption>(1) Seletor de conta · (2) Connectabil - Saldo via Boleto.</figcaption></figure></li>
+    <li><b class="t">Ativar uma campanha</b><p>Na aba Campanhas, ligue a chave da coluna Desativado/Ativado na linha da campanha. Depois clique em Conferir e publicar.</p>
+      <figure class="shot"><img src="assets/prints/ma-2-campanhas.jpg" alt="Lista de campanhas com as chaves de ativação" loading="lazy"><figcaption>(1) Aba Campanhas · (2) Chave de ativação · (3) Conferir e publicar.</figcaption></figure></li>
+    <li><b class="t">Ativar um conjunto de anúncios</b><p>Clique no nome da campanha para ver os conjuntos dela. Ligue a chave do conjunto que deve veicular e publique.</p>
+      <figure class="shot"><img src="assets/prints/ma-3-conjuntos.jpg" alt="Conjuntos de anúncios de uma campanha" loading="lazy"><figcaption>(1) Conjuntos da campanha selecionada · (2) Chave do conjunto · (3) Conferir e publicar.</figcaption></figure></li>
+    <li><b class="t">Ativar um anúncio dentro do conjunto</b><p>Clique no nome do conjunto para ver os anúncios. Ligue a chave do anúncio e publique. Deixe 3 a 5 anúncios ativos por conjunto.</p>
+      <figure class="shot"><img src="assets/prints/ma-4-anuncios.jpg" alt="Anúncios de um conjunto com as chaves de ativação" loading="lazy"><figcaption>(1) Anúncios do conjunto · (2) Chave do anúncio · (3) Conferir e publicar.</figcaption></figure></li>
+    <li><b class="t">Criar um anúncio novo num conjunto existente</b><p>Com o conjunto aberto, clique em + Criar, escolha a aba Novo conjunto de anúncios ou anúncio, mantenha a campanha e o conjunto e dê nome ao anúncio no padrão.</p>
+      <figure class="shot"><img src="assets/prints/ma-5-novo-anuncio.jpg" alt="Janela para criar anúncio em conjunto existente" loading="lazy"><figcaption>(1) Novo conjunto de anúncios ou anúncio · (2) Campanha · (3) Usar conjunto existente · (4) Nome do anúncio.</figcaption></figure></li>
+    <li><b class="t">Criar uma campanha nova</b><p>Em + Criar › Criar nova campanha, mantenha o tipo Leilão e escolha o objetivo: <b>Leads</b> para captação ou <b>Tráfego</b> para levar à LP.</p>
+      <figure class="shot"><img src="assets/prints/ma-6-objetivo.jpg" alt="Escolha do objetivo da campanha" loading="lazy"><figcaption>(1) Criar nova campanha · (2) Leads · Tráfego logo acima.</figcaption></figure></li>
+  </ol>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Ativar gera gasto.</b> Antes de ligar qualquer chave, confira orçamento, datas, público e se o formulário ou a LP estão funcionando.</p></div></div>
+
+  <h2 id="ma-nomes">Nomenclatura</h2>
+  <p>Mantenha o padrão que já está no Gerenciador, para os relatórios agruparem certo.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Nível</th><th>Padrão</th><th>Exemplo real</th></tr></thead><tbody>
+    <tr><td>Campanha</td><td><code>[B2B|B2C] Oferta | OBJETIVO | TEMPERATURA</code></td><td>[B2C] Analista a Líder | CAPTAÇÃO | FRIO</td></tr>
+    <tr><td>Campanha</td><td><code>[B2B] Produto - Ação</code></td><td>[B2B] SaaS - Agende Demo</td></tr>
+    <tr><td>Conjunto</td><td><code>Público | Região | Idade</code></td><td>Empresários contábeis | Core | 28-60</td></tr>
+    <tr><td>Anúncio</td><td><code>Formato | Ângulo | versão</code></td><td>Carrossel | Dor da vaga | v2</td></tr>
+  </tbody></table></div>
+
+  <h2 id="ma-publicos">Segmentações usadas</h2>
+  <p>Estrutura de públicos que aparece no histórico das campanhas. Antes de duplicar uma campanha antiga, abra o conjunto no Gerenciador e confira os interesses exatos.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Público</th><th>ICP</th><th>Como montar</th><th>Usado em</th></tr></thead><tbody>
+    <tr><td><b>Frio · Empresários contábeis</b></td><td>B2B</td><td>Região Core; donos, sócios e gestores de escritórios contábeis; interesses em contabilidade, escritório contábil e gestão; excluir base de candidatos</td><td>[B2B] jul-ago Recrutamento · [B2B] SaaS - Agende Demo</td></tr>
+    <tr><td><b>Frio · RH e gestores</b></td><td>B2B</td><td>RH e coordenadores de escritórios e empresas atendidas; foco em quem contrata 3+ vezes por ano (Banco de Talentos)</td><td>LP Banco de Talentos (dez/26)</td></tr>
+    <tr><td><b>Isca de conteúdo</b></td><td>B2B</td><td>Mesmo público frio B2B, com oferta de estudo ou pesquisa em troca do cadastro</td><td>[B2B] Pesquisa de Mercado · Pesquisa de Mercado 2026</td></tr>
+    <tr><td><b>Lista de clientes</b></td><td>B2B</td><td>Público personalizado com as listas de clientes (exportadas do Connectabil Mail) para reativação</td><td>Campanha de ativação da carteira</td></tr>
+    <tr><td><b>Lookalike de pagantes</b></td><td>B2B</td><td>LAL 1–3% a partir dos clientes que já compraram</td><td>Recomendado no documento de ICPs</td></tr>
+    <tr><td><b>Remarketing Moonflag</b></td><td>B2B/B2C</td><td>Públicos e leads trabalhados pela antiga agência (desde 2024), para remarketing e base de LAL</td><td>Reaproveitamento de base</td></tr>
+    <tr><td><b>Frio · Profissionais</b></td><td>B2C</td><td>Profissionais de fiscal, contábil, DP e financeiro; interesses em contabilidade e carreira</td><td>[B2C] Analista a Líder | CAPTAÇÃO | FRIO</td></tr>
+    <tr><td><b>Quente · Engajados</b></td><td>B2C</td><td>Quem interagiu com os perfis, assistiu vídeos ou visitou o site</td><td>[B2C] Analista a Líder | CAPTAÇÃO | QUENTE</td></tr>
+    <tr><td><b>Carrinho</b></td><td>B2C</td><td>Quem começou a inscrição e não concluiu</td><td>[B2C] Analista a Líder | CARRINHO</td></tr>
+    <tr><td><b>LAL RDD + Connectabil</b></td><td>B2C</td><td>Semelhante à base conjunta RDD + Connectabil</td><td>[B2C LAL] RDD + CONNECTABIL</td></tr>
+    <tr><td><b>Patrocínio de vaga</b></td><td>B2C</td><td>Profissionais da área e região da vaga</td><td>[B2C] Patrocínio de Vaga</td></tr>
+  </tbody></table></div>
+
+  <h2 id="ma-hist">O que o histórico mostra</h2>
+  <style>.bars{margin:14px 0}.bar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,2fr) 76px;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:14px}.bar:first-child{border-top:0}.bar i{display:block;height:12px;border-radius:6px;background:var(--g)}.bar i.b{background:var(--p)}.bar b{text-align:right;font-variant-numeric:tabular-nums}.bar small{display:block;color:var(--mut);font-size:12px}@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 70px}.bar>div:nth-child(2){grid-column:1/-1;order:3}}</style>
+  <p>Custo por lead (CPL) acumulado de cada campanha. Barras menores são melhores. Verde é B2B, roxo é B2C.</p>
+  <div class="bars" id="cplbars"></div>
+  <p style="font-size:13px;color:var(--mut)">Fonte: tabela meta_campanhas do Dashboard Comercial (Supabase), consultada em 16/12/2026. Campanhas sem leads ou com menos de R$ 100 investidos ficaram fora.</p>
+  <div class="grid">
+    <div class="card"><div class="k">R$ 6,86</div><p><b>Isca de conteúdo ganha no B2B.</b> A Pesquisa de Mercado gerou lead B2B a menos de um terço do custo do Agende Demo.</p></div>
+    <div class="card"><div class="k">R$ 26,25</div><p><b>Referência B2B atual.</b> CPL do [B2B] SaaS - Agende Demo, campanha ativa. Use como teto para novas campanhas B2B.</p></div>
+    <div class="card"><div class="k">R$ 11,62</div><p><b>Quente custa menos que frio no B2C.</b> Captação quente saiu 40% mais barata que a fria (R$ 19,52).</p></div>
+    <div class="card"><div class="k">R$ 0,83</div><p><b>Vaga concreta converte.</b> O patrocínio de vaga teve o menor CPL de todo o histórico.</p></div>
+  </div>
+
+  <h2 id="ma-criativo">Racional dos criativos</h2>
+  <div class="two">
+    <div class="card"><h3>B2B · dono de escritório</h3>
+      <ul>
+        <li><b>Comece pela dor de operação</b>: vaga aberta travando fechamento, sócio cobrindo a função, candidato que não conhece sistema contábil.</li>
+        <li><b>Especialização é o diferencial</b>: a Connectabil é a única especializada em contabilidade e finanças. Em comparação com plataformas generalistas, não cite tamanho de base.</li>
+        <li><b>Prova parecida com ele</b>: "+1.000 escritórios contábeis por ano" funciona melhor que logos de grandes empresas.</li>
+        <li><b>Assessoria</b>: candidatos ideais em média em 7 dias, FastPass em até 5 dias, reposição garantida.</li>
+        <li><b>Banco de Talentos</b>: não prometa prazo de 7 dias. Fale de autonomia, triagem pela GlórIA e economia para quem contrata 3+ vezes por ano.</li>
+        <li>Linguagem de operação e prazo, nunca de RH. Pessoas reais e escritórios verossímeis.</li>
+      </ul></div>
+    <div class="card"><h3>B2C · profissional da área</h3>
+      <ul>
+        <li><b>Vaga concreta primeiro, marca depois</b>: cargo, salário ou faixa, modalidade e benefícios no topo.</li>
+        <li><b>Modalidade é filtro</b>: híbrido e remoto em destaque quando houver.</li>
+        <li><b>Jornada curta</b>: "candidatura em poucos minutos", e explique antes a entrevista com a GlórIA.</li>
+        <li><b>Carreira e IA</b>: conteúdo de crescimento (De Analista a Líder, IA na profissão) aquece a base.</li>
+        <li>Pessoas em ação, expressões naturais, nada de imagem plástica de banco de imagens.</li>
+      </ul></div>
+  </div>
+  <div class="callout pu"><b class="i">i</b><div><p><b>Estrutura que funciona no feed:</b> gancho em até 6 palavras no topo, imagem de pessoa real, um dado ou prova no meio, logo e CTA embaixo. Siga a hierarquia: mensagem principal, apoio, elementos visuais, marca e CTA.</p></div></div>
+
+  <h2 id="ma-copy">Copys prontas</h2>
+  <p>Modelos para adaptar. Troque o que estiver entre colchetes e nunca invente números.</p>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>B2B · Dor da vaga (Assessoria)</b>
+Título: A vaga aberta parou o fechamento?
+Texto: Quando um analista fiscal sai, quem cobre é o sócio. A Connectabil encontra profissionais que já dominam a rotina contábil, com entrevista feita pela nossa tecnologia, a GlórIA, e reposição garantida. Você só conversa com os finalistas.
+Destaque: candidatos ideais em média em 7 dias.
+CTA: Fale com um especialista</span></div>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>B2B · Especialização</b>
+Título: Recrutamento feito por quem entende de contabilidade
+Texto: Plataformas genéricas falam com todo mundo. A Connectabil é especializada só em contabilidade e finanças: entende de fiscal, DP e contábil e entrega candidatos que chegam prontos para a rotina do seu escritório.
+CTA: Quero contratar melhor</span></div>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>B2B · Banco de Talentos (demo)</b>
+Título: Contrata mais de 3 vezes por ano?
+Texto: Com o Banco de Talentos, seu escritório acessa o maior banco de talentos contábeis e financeiros do Brasil e deixa a triagem com a GlórIA, nossa tecnologia. Mais autonomia, menos currículo para ler.
+CTA: Agende uma demonstração</span></div>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>B2C · Vaga patrocinada</b>
+Título: [Cargo] · [Modalidade] · [Cidade]
+Texto: [Salário ou faixa] + [benefícios principais]. Vaga em [tipo de empresa]. Candidatura em poucos minutos e entrevista pelo WhatsApp com a GlórIA.
+CTA: Candidatar-se</span></div>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>B2C · Carreira</b>
+Título: Do operacional à liderança: o que muda?
+Texto: Na contabilidade, quem cresce é quem domina a técnica e aprende a liderar. Conteúdo gratuito da Connectabil para quem quer dar o próximo passo.
+CTA: Quero participar</span></div>
+
+  <h2 id="ma-check">Checklist antes de publicar</h2>
+  <ul>
+    <li>Conta certa (B2B em Saldo via Boleto, B2C em SaaS)</li>
+    <li>Base de candidatos excluída em campanha B2B</li>
+    <li>Nenhuma menção a SP, RJ, MG ou "Região Core" no criativo</li>
+    <li>GlórIA citada como "nossa tecnologia", com roupa nas cores da marca</li>
+    <li>Nenhum número inventado; e-mail contato@connectabil.com</li>
+    <li>Logo aplicado conforme o Brandbook, sem distorção</li>
+    <li>Formulário novo incluído no webhook do Make e lead de teste chegando ao RD (Sales › Entrada), ao e-mail da vendedora e à ROLETA. Veja <a href="#automacao">Automação de leads</a></li>
+    <li>Nomenclatura no padrão</li>
+  </ul>
+</section>
+<!-- ============ E-MAIL ============ -->
+<section class="pg" id="p-email">
+  <div class="cover"></div>
+  <div class="ph"><h1>Disparo de e-mail</h1><p>Como montar e enviar uma campanha no Connectabil Mail, o disparador próprio da Connectabil.</p>
+  <div class="meta"><span class="chip g">Aquisição</span><a class="chip" href="https://email.connectabil.com/app/" target="_blank" rel="noopener">email.connectabil.com</a></div></div>
+  <div class="toc"><a href="#em-regras">Regras</a><a href="#em-passo">Enviar uma campanha</a><a href="#em-lista">Criar e importar lista</a></div>
+
+  <h2 id="em-regras">Regras do disparo</h2>
+  <div class="grid">
+    <div class="card"><h3>Remetente</h3><p>Sai como "Connectabil" e assina "Equipe Connectabil". Nunca com o nome de alguém do time.</p></div>
+    <div class="card"><h3>Horário</h3><p>Só dias úteis, sem feriados. Manhã entre 08h e 08h30, tarde entre 13h e 14h.</p></div>
+    <div class="card"><h3>Frequência</h3><p>Cada contato recebe no máximo 2 e-mails por dia.</p></div>
+    <div class="card"><h3>Público</h3><p>Campanha B2B vai só para listas de clientes. Nunca inclua listas de candidatos.</p></div>
+  </div>
+
+  <h2 id="em-passo">Enviar uma campanha</h2>
+  <ol class="steps">
+    <li><b class="t">Entre no Connectabil Mail</b><p>Acesse <a href="https://email.connectabil.com/app/" target="_blank" rel="noopener">email.connectabil.com</a> com seu usuário da equipe e clique em Entrar. O disparador não fica dentro da V2.</p>
+      <figure class="shot"><img src="assets/prints/em-1-login.jpg" alt="Tela de login do Connectabil Mail" loading="lazy"><figcaption>Use o usuário e a senha da equipe.</figcaption></figure></li>
+    <li><b class="t">Abra Campanhas › Nova campanha</b><p>No menu lateral, clique em Campanhas e depois no botão Nova campanha, no canto superior direito.</p>
+      <figure class="shot"><img src="assets/prints/em-2-campanhas.jpg" alt="Tela de campanhas com o botão Nova campanha" loading="lazy"><figcaption>(1) Nova campanha.</figcaption></figure></li>
+    <li><b class="t">Etapa 1 · Básico</b><ul>
+      <li><b>Tipo</b>: Campanha. "Pedido de confirmação" é só para listas com opt-in duplo.</li>
+      <li><b>Nome da campanha</b> (interno): <code>[Campanha] Público · data · turno</code>.</li>
+      <li><b>Assunto</b>: até 50 caracteres para aparecer inteiro no celular. Use a variável Primeiro nome quando fizer sentido.</li>
+      <li><b>Remetente</b>: Connectabil &lt;noreply@eventos.connectabil.com&gt; (padrão).</li>
+      <li><b>Responder para</b>: Atendimento &lt;contato@connectabil.com&gt;.</li>
+      <li><b>Tags</b>: a tag da campanha, para achar nos relatórios.</li></ul>
+      <figure class="shot"><img src="assets/prints/em-3-basico.jpg" alt="Etapa Básico da nova campanha" loading="lazy"><figcaption>(1) Nome interno · (2) Assunto e variáveis · (3) Remetente · (4) Responder para.</figcaption></figure></li>
+    <li><b class="t">Etapa 2 · Destinatários</b><p>Marque as listas que vão receber. Quem está em mais de uma lista recebe só uma vez. Confira se nenhuma lista de candidatos entrou numa campanha B2B.</p>
+      <figure class="shot"><img src="assets/prints/em-4-destinatarios.jpg" alt="Etapa Destinatários com a seleção de listas" loading="lazy"><figcaption>(1) Marque as listas. O resumo à direita mostra o que foi escolhido.</figcaption></figure></li>
+    <li><b class="t">Etapa 3 · Conteúdo</b><p>Escolha o modelo, o formato (texto formatado, HTML, Markdown ou texto simples) e escreva o e-mail. Use cores e logo do Brandbook, CTA para o WhatsApp (11) 96138-1052 e assinatura "Equipe Connectabil".</p>
+      <figure class="shot"><img src="assets/prints/em-5-conteudo.jpg" alt="Etapa Conteúdo com editor e prévia" loading="lazy"><figcaption>(1) Modelo · (2) Formato · (3) Prévia de como o e-mail chega.</figcaption></figure></li>
+    <li><b class="t">Etapa 4 · Revisão e envio</b><p>Resolva o checklist, envie um teste para você e confira no celular. Em "Quando enviar?", escolha Agendar e defina data e hora dentro da regra. Só então confirme.</p>
+      <figure class="shot"><img src="assets/prints/em-6-revisao.jpg" alt="Etapa Revisão e envio com checklist, teste e agendamento" loading="lazy"><figcaption>(1) Enviar teste · (2) Agendar · (3) Confirmar o envio.</figcaption></figure></li>
+    <li><b class="t">Acompanhe e trate as respostas</b><p>Em Relatórios, veja aberturas e cliques. Em Bounces, limpe endereços inválidos. Lead que respondeu ou chamou no WhatsApp entra na roleta com origem Email marketing e no RD com origem Email Marketing.</p></li>
+  </ol>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Antes de clicar em Enviar campanha:</b> confira listas, horário e se o teste chegou certo. O envio não pode ser desfeito.</p></div></div>
+
+  <h2 id="em-lista">Criar e importar uma lista</h2>
+  <ol class="steps">
+    <li><b class="t">Prepare o arquivo</b><p>CSV com a coluna email (obrigatória) e name. Remova blacklist, duplicados e quem pediu para não ser contatado. O sistema oferece um CSV de exemplo.</p></li>
+    <li><b class="t">Listas › Nova lista</b><p>Dê o nome no padrão <code>[Campanha] Segmento · detalhe</code>, marque Privada e opt-in Simples, adicione a tag e clique em Criar lista.</p>
+      <figure class="shot"><img src="assets/prints/em-7-nova-lista.jpg" alt="Tela Nova lista" loading="lazy"><figcaption>(1) Nome · (2) Privada · (3) Criar lista.</figcaption></figure></li>
+    <li><b class="t">Importe os assinantes</b><p>Na Visão geral, clique em Importar assinantes. Escolha o arquivo, o modo Inscrever, a lista de destino e o separador, e inicie a importação.</p>
+      <figure class="shot"><img src="assets/prints/em-8-importar.jpg" alt="Tela Importar assinantes" loading="lazy"><figcaption>(1) Arquivo · (2) Lista de destino e separador · (3) Iniciar importação.</figcaption></figure></li>
+  </ol>
+  <div class="callout"><b class="i">i</b><div><p><b>Respostas aos disparos:</b> quem responde um e-mail marketing escreve para contato@. Essas respostas são lidas por uma automação que leva ao RD quem pede atendimento. Veja <a href="#au-email">Automação de leads › Respostas de e-mail marketing</a>.</p></div></div>
+</section>
+
+<!-- ============ LEADS ============ -->
+<section class="pg" id="p-leads">
+  <div class="cover"></div>
+  <div class="ph"><h1>Aquisição de leads</h1><p>Os conectores usados para encontrar empresas que estão contratando agora e transformar isso em leads no RD.</p>
+  <div class="meta"><span class="chip g">Aquisição</span><span class="chip">Prospecção ativa</span></div></div>
+  <div class="toc"><a href="#ld-con">Conectores</a><a href="#ld-varredura">Varredura de vagas</a><a href="#ld-prompt">Prompt pronto</a></div>
+
+  <h2 id="ld-con">Conectores</h2>
+  <div class="vend" id="conns"></div>
+
+  <h2 id="ld-varredura">Varredura de empresas com vagas abertas</h2>
+  <ol class="steps">
+    <li><b class="t">Defina o recorte</b><p>Cargos: contábil, fiscal, DP, legalização e financeiro. Região: SP, RJ e MG. Período: vagas publicadas nos últimos 15 dias.</p></li>
+    <li><b class="t">Rode a busca</b><p>Use o prompt abaixo no Claude. Fontes: Catho, Indeed, InfoJobs e LinkedIn Vagas.</p></li>
+    <li><b class="t">Filtre pelo ICP</b><ul><li>Só escritórios e empresas de serviços contábeis e financeiros.</li><li>Fora: agências de recrutamento e seleção e vagas confidenciais.</li><li>Cada empresa precisa de ao menos telefone; separe com contato e sem contato.</li></ul></li>
+    <li><b class="t">Enriqueça</b><p>Apollo.io para achar o decisor (sócio, coordenador, RH). Mailerfind para validar o e-mail.</p></li>
+    <li><b class="t">Cruze com a carteira do RD</b><p>Busque a empresa na aba <a href="#carteiras">Carteira de clientes</a> (ou direto no RD CRM). Se ela já tem responsável no RD, o lead vai para essa responsável.</p></li>
+    <li><b class="t">Registre na planilha</b><p>Google Sheets "Prospecção | Vagas Contábeis SP-RJ-MG".</p></li>
+    <li><b class="t">Suba no RD</b><p>Origem <b>Claude Research | Ferramentas de Seleção</b> (varredura) ou <b>Prospecção (IS)</b> (prospecção manual). Produto de interesse: Recruta100 ou RecrutaSim+, conforme o cargo.</p></li>
+    <li><b class="t">Aborde com o gancho da vaga</b><p>"Vi que vocês estão com vaga de [cargo] aberta": é o gatilho mais forte do ICP B2B.</p></li>
+  </ol>
+
+  <h2 id="ld-prompt">Prompt pronto</h2>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx">Pesquise vagas abertas publicadas nos últimos 15 dias em Catho, Indeed, InfoJobs e LinkedIn Vagas para os cargos de assistente, analista e coordenador nas áreas contábil, fiscal, departamento pessoal, legalização e financeiro, nos estados de São Paulo, Rio de Janeiro e Minas Gerais.
+Considere apenas escritórios de contabilidade e empresas de serviços contábeis e financeiros. Exclua agências de recrutamento e seleção e vagas de empresas confidenciais.
+Para cada empresa, traga: nome, CNPJ (se encontrar), cidade e UF, cargo da vaga, link da vaga, data de publicação, site, telefone e e-mail.
+Separe as empresas com contato das sem contato e entregue em uma planilha chamada "Prospecção | Vagas Contábeis SP-RJ-MG".</span></div>
+</section>
+
+<!-- ============ BRANDBOOK ============ -->
+<section class="pg" id="p-brandbook">
+  <div class="cover pu"></div>
+  <div class="ph"><h1>Brandbook</h1><p>A identidade visual da Connectabil para consultar no dia a dia: logos, cores, tipografia, fotografia e o que fazer e não fazer com a marca.</p>
+  <div class="meta"><span class="chip p">Marca</span><span class="chip">Brand Guidelines v1.0 · mar/2025</span></div>
+  <p style="margin-top:16px"><a class="btn" href="https://drive.google.com/file/d/1AncRnOYH4Jle5Tapw-R1cw7ULc_V13XE/view?usp=drivesdk" target="_blank" rel="noopener">Abrir Brandbook completo (PDF no Drive)</a></p></div>
+  <div class="toc"><a href="#bb-logos">Logos</a><a href="#bb-cores">Cores</a><a href="#bb-tipo">Tipografia</a><a href="#bb-uso">Uso do logo</a><a href="#bb-fazer">Faça e não faça</a><a href="#bb-voz">Tom de voz</a><a href="#bb-foto">Fotografia</a></div>
+
+  <h2 id="bb-logos">Logos para baixar</h2>
+  <style>.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:14px 0}.lg{border:1px solid var(--line);border-radius:12px;overflow:hidden}.lg .pv{height:120px;display:grid;place-items:center;padding:22px}.lg .pv img{max-width:100%;max-height:52px;width:auto;height:auto}.lg .pv.sq img{max-height:70px}.lg .ft{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line);font-size:13.5px;font-weight:600}.dk{background:#150F29}.lt{background:#fff}.gr{background:#07C86F}</style>
+  <div class="logos" id="logos"></div>
+  <p style="font-size:13px;color:var(--mut)" id="dlnote">Os arquivos são PNG em alta resolução (3x), com fundo transparente.</p>
+
+  <h2 id="bb-cores">Cores</h2>
+  <p>Clique em qualquer código para copiar.</p>
+  <style>.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:14px 0}.s{border:1px solid var(--line);border-radius:12px;overflow:hidden}.s .c{height:92px;display:flex;align-items:flex-end;padding:10px 12px;color:#fff;font-weight:800}.s .c.l{color:#150F29}.s .v{padding:8px 10px;display:grid;gap:4px}.s .v button{display:flex;justify-content:space-between;gap:8px;border:0;background:var(--soft);border-radius:6px;padding:6px 8px;font-size:13px;text-align:left;min-height:32px}.s .v button span{color:var(--mut);font-weight:600}.s .v button:hover{outline:1px solid var(--g)}</style>
+  <div class="sw" id="swatches"></div>
+  <h3>Como dosar as cores</h3>
+  <ul>
+    <li><b>Branco e tons escuros</b> têm sempre espaço de destaque, para um visual clean e elegante.</li>
+    <li><b>Verde</b> é a cor principal e predominante da marca: é ela que gera reconhecimento.</li>
+    <li><b>Roxo</b> é cor de apoio: complementa o verde, nunca compete com ele.</li>
+    <li>Em textos funcionais, use combinações de alto contraste (navy no branco, branco no navy).</li>
+  </ul>
+
+  <h2 id="bb-tipo">Tipografia</h2>
+  <style>.ty{border:1px solid var(--line);border-radius:12px;padding:20px;margin:14px 0}.ty .aa{font-size:64px;font-weight:800;line-height:1;letter-spacing:-.02em}.wts{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;color:var(--mut)}</style>
+  <div class="ty"><div class="aa">Aa</div><p><b>Plus Jakarta Sans</b>, fonte oficial da marca (Google Fonts, gratuita).</p>
+    <div class="wts"><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><span style="font-weight:600">Semi Bold</span><span style="font-weight:700">Bold</span><span style="font-weight:800">Extra Bold</span></div>
+    <p style="margin-top:12px"><a href="https://fonts.google.com/specimen/Plus+Jakarta+Sans" target="_blank" rel="noopener">Baixar no Google Fonts</a></p></div>
+  <div class="tw"><table class="stack"><thead><tr><th>Uso</th><th>Tamanho de referência</th></tr></thead><tbody>
+    <tr><td>Destaque</td><td>acima de 65px</td></tr><tr><td>Títulos</td><td>acima de 55px</td></tr><tr><td>Subtítulos</td><td>35 a 65px</td></tr><tr><td>Tópicos</td><td>25 a 50px</td></tr><tr><td>Texto corrido</td><td>14 a 35px</td></tr><tr><td>Notas</td><td>6 a 14px</td></tr>
+  </tbody></table></div>
+  <div class="callout warn"><b class="i">!</b><div><p>A página de hierarquia do Brandbook cita a fonte <b>Geist</b>. Até isso ser validado, use Plus Jakarta Sans em tudo.</p></div></div>
+
+  <h2 id="bb-uso">Uso do logo</h2>
+  <div class="grid">
+    <div class="card"><h3>Versões</h3><p>Principal (horizontal) sempre que possível. Secundária só quando o espaço pedir. Existe versão com a tagline "O SIM muda tudo!".</p></div>
+    <div class="card"><h3>Combinações</h3><p>Principal: fonte escura e círculo verde. Alternativas: fonte branca e círculo verde, ou tudo branco. Priorize o círculo verde visível.</p></div>
+    <div class="card"><h3>Área de proteção</h3><p>A altura da letra "o" é 1x. Deixe 0,2x livre em volta do logo, sem nada encostando.</p></div>
+    <div class="card"><h3>Tamanho mínimo</h3><p>Digital: 100px de largura. Impresso: 30mm. Sempre confira a leitura antes de publicar.</p></div>
+  </div>
+  <h3>O símbolo</h3>
+  <p>Os círculos formam a letra C e representam o ecossistema contábil conectado. O ponto verde é a peça-chave que completa a conexão: o talento, a oportunidade, a transformação. Ele também pode ser usado como elemento gráfico sobre fotos de pessoas, para destacar quem faz parte do ecossistema.</p>
+
+  <h2 id="bb-fazer">Faça e não faça</h2>
+  <div class="two">
+    <div class="do"><h3>Faça</h3><ul>
+      <li>Use os arquivos oficiais desta página</li>
+      <li>Mantenha o círculo verde visível</li>
+      <li>Respeite área de proteção e tamanho mínimo</li>
+      <li>Use branco e espaço vazio para dar respiro</li>
+      <li>Verde como cor principal, roxo como apoio</li>
+      <li>Hierarquia clara: mensagem, apoio, visual, marca e CTA</li>
+      <li>Pessoas reais, naturais e em contexto</li>
+      <li>Escreva "Connectabil" sempre com C maiúsculo e dois "n"</li>
+    </ul></div>
+    <div class="dont"><h3>Não faça</h3><ul>
+      <li>Não use bordas no logo</li>
+      <li>Não altere o desenho nem a estrutura</li>
+      <li>Não distorça (esticar ou achatar)</li>
+      <li>Não aplique sombra</li>
+      <li>Não altere as cores oficiais</li>
+      <li>Não crie versões não autorizadas</li>
+      <li>Não use cores aleatórias ou muitas cores numa peça</li>
+      <li>Não use gradientes e efeitos sem função</li>
+      <li>Não adicione textos que o briefing não pediu</li>
+    </ul></div>
+  </div>
+
+  <h2 id="bb-voz">Tom de voz</h2>
+  <div class="grid">
+    <div class="card"><h3>Inteligência e tecnologia</h3><p>Precisos e objetivos, com base em dados e inovação.</p></div>
+    <div class="card"><h3>Energia e transformação</h3><p>Paixão e propósito: o trabalho muda vidas.</p></div>
+    <div class="card"><h3>Proximidade e confiança</h3><p>Humanos e acessíveis, como parceiros estratégicos.</p></div>
+  </div>
+  <p><b>Valores que guiam a criação:</b> Paixão ou nada · Foco no resultado · Salvamos e somos salvos pelo SIM · Queremos o impossível.</p>
+  <p><b>Pilares da marca:</b> conexões que geram prosperidade · construindo o futuro do trabalho · empoderamento profissional · vocação em apoiar e valorizar pessoas · sustentabilidade e responsabilidade.</p>
+
+  <h2 id="bb-foto">Fotografia</h2>
+  <div class="two">
+    <div class="do"><h3>Busque</h3><ul><li>Pessoas como protagonistas</li><li>Expressões autênticas e momentos de conquista</li><li>Colaboração, mentoria e troca</li><li>Profissionais em ação, ambientes reais</li><li>Boa luz e diversidade</li></ul></div>
+    <div class="dont"><h3>Evite</h3><ul><li>Imagens plásticas e pouco naturais</li><li>Tratamento excessivo, que deixa genérico</li><li>IA com cara de IA</li><li>Foco só no problema, sem mostrar solução</li></ul></div>
+  </div>
+  <h3>Formatos</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Peça</th><th>Tamanho</th><th>Cuidado</th></tr></thead><tbody>
+    <tr><td>Feed Instagram</td><td>1080 × 1350 px</td><td>Leitura no celular, margens de segurança</td></tr>
+    <tr><td>Stories e Reels</td><td>1080 × 1920 px</td><td>Nada importante nas bordas</td></tr>
+    <tr><td>YouTube e vídeo horizontal</td><td>1920 × 1080 px</td><td>Thumb legível em tela pequena</td></tr>
+  </tbody></table></div>
+</section>
+<!-- ============ GLÓRIA ============ -->
+<section class="pg" id="p-gloria">
+  <div class="cover pu"></div>
+  <div class="ph"><h1>Guia da GlórIA</h1><p>Quem ela é, como ela aparece e como produzir fotos e vídeos sem perder a consistência do personagem.</p>
+  <div class="meta"><span class="chip p">Marca</span><span class="chip">@gloriadaconnectabil</span><a class="chip" href="https://connectabilmarketing.github.io/gloria/" target="_blank" rel="noopener">Playbook completo do avatar</a></div></div>
+  <div class="toc"><a href="#gl-quem">Quem é</a><a href="#gl-fotos">Fotos principais</a><a href="#gl-visual">Regras de visual</a><a href="#gl-prod">Produção</a><a href="#gl-faz">Faz e não faz</a><a href="#gl-prompt">Prompts</a></div>
+
+  <h2 id="gl-quem">Quem é a GlórIA</h2>
+  <p class="lead">A GlórIA é a tecnologia da Connectabil que faz a primeira etapa de entrevistas pelo WhatsApp. Ela está dentro dos planos SaaS e da Assessoria de Recrutamento (Recruta100 e RecrutaSim+), com avaliação técnica, fit cultural e relatório por candidato.</p>
+  <div class="grid">
+    <div class="card"><h3>Personalidade</h3><p>Descontraída, simpática e carismática, mas elegante. Passa segurança e entende do nicho contábil e financeiro.</p></div>
+    <div class="card"><h3>Jeito de falar</h3><p>Calorosa, simples e direta, com frases curtas. Carinhosa sem ser piegas, direta sem ser seca.</p></div>
+    <div class="card"><h3>Missão</h3><p>Ajudar profissionais e escritórios a terem mais SIMs na carreira e no desenvolvimento.</p></div>
+  </div>
+
+  <h2 id="gl-fotos">Fotos principais</h2>
+  <style>.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:14px 0}.gal figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block}.gal figcaption{padding:10px 12px;font-size:13.5px}.gal figcaption b{display:block}.gal .bad img{filter:saturate(.9)}.gal .bad figcaption b{color:var(--r)}.gal .ok figcaption b{color:var(--gt)}</style>
+  <div class="gal">
+    <figure class="ok"><img src="assets/gloria-roxo-headset.jpg" alt="GlórIA de camisa roxa e headset" loading="lazy"><figcaption><b>Referência de rosto</b>Camisa roxa da marca, headset, óculos e correntinha.</figcaption></figure>
+    <figure class="ok"><img src="assets/gloria-blazer-navy.jpg" alt="GlórIA de blazer navy com tablet" loading="lazy"><figcaption><b>Institucional</b>Blazer navy com blusa lilás, ar livre.</figcaption></figure>
+    <figure class="ok"><img src="assets/gloria-listrada-navy.jpg" alt="GlórIA de camisa listrada navy" loading="lazy"><figcaption><b>Escritório</b>Camisa listrada navy e branca.</figcaption></figure>
+    <figure class="bad"><img src="assets/gloria-casual-evitar.jpg" alt="GlórIA de camiseta branca e calça cinza" loading="lazy"><figcaption><b>Atenção</b>Look casual branco e cinza não usa as cores da marca. No casual, inclua uma peça verde, roxa ou navy.</figcaption></figure>
+  </div>
+
+  <h2 id="gl-visual">Regras de visual</h2>
+  <ol class="steps">
+    <li><b class="t">Roupa sempre nas cores da Connectabil</b><p>Verde #07C86F, roxo #610DAB, navy #150F29, com branco e lilás como apoio. Vale para social e casual (jeans e camiseta também, desde que com uma peça da paleta).</p></li>
+    <li><b class="t">Atenção à cor do cabelo</b><p>Cacheado, na altura dos ombros, grisalho com mechas castanhas. Confira em toda imagem nova: o cabelo não pode escurecer, clarear, ficar loiro ou liso. Se mudou, refaça.</p></li>
+    <li><b class="t">Elementos fixos</b><p>Óculos redondos de armação tartaruga e correntinha delicada com pingente pequeno reproduzindo fielmente o logo da Connectabil, no centro do colo (nunca como estampa ou adesivo).</p></li>
+    <li><b class="t">Logo no cenário em contexto empresarial</b><p>Em escritório ou ambiente corporativo, o logo da Connectabil aparece discreto no cenário.</p></li>
+    <li><b class="t">Rosto travado</b><p>Use sempre a foto de referência como trava de rosto (face lock) ao gerar cenas novas.</p></li>
+    <li><b class="t">Detalhes da história</b><p>A coelha da GlórIA se chama Catena e é preta.</p></li>
+  </ol>
+
+  <h2 id="gl-prod">Como produzir</h2>
+  <div class="grid">
+    <div class="card"><h3>Fotos</h3><p><b>Sempre no ChatGPT</b>, com a foto de referência anexada e o prompt base abaixo.</p></div>
+    <div class="card"><h3>Vídeos com avatar animado</h3><p><b>Sempre no HeyGen</b>, que tem a voz clonada da GlórIA (a Connectabil tem os direitos da voz).</p></div>
+    <div class="card"><h3>Vídeos sem animação</h3><p><b>Sempre no Claude Code</b>: motion com fotos, textos e marca, sem o avatar falando.</p></div>
+  </div>
+  <h3>Roteiro para o HeyGen</h3>
+  <ul>
+    <li>Escreva "Conectábil" com acento no roteiro, para a voz pronunciar certo.</li>
+    <li>Ela precisa gesticular um pouco. Nada de mãos fora do quadro, que deixa o vídeo robotizado.</li>
+    <li>Institucional: até 1 minuto. Fechamento padrão: "Conheça a Connectabil. O SIM muda tudo".</li>
+    <li>Abertura de apresentação: "Olá, eu sou a GlórIA da Connectabil..."</li>
+  </ul>
+
+  <h2 id="gl-faz">O que ela faz e não faz</h2>
+  <div class="two">
+    <div class="do"><h3>A GlórIA faz</h3><ul>
+      <li>Entrevista a primeira etapa pelo WhatsApp</li>
+      <li>Pergunta sobre experiência, conhecimentos, perfil e raciocínio</li>
+      <li>Organiza as informações e gera relatório por candidato</li>
+      <li>Avalia técnica e fit cultural</li>
+      <li>Fala de carreira e recrutamento com calor e clareza</li>
+      <li>É transparente: é uma personagem e uma tecnologia</li>
+    </ul></div>
+    <div class="dont"><h3>A GlórIA não faz</h3><ul>
+      <li>Não decide a contratação: a decisão final é da Connectabil e da empresa</li>
+      <li>Não promete vaga nem o que não pode entregar</li>
+      <li>Não dá opinião política</li>
+      <li>Não finge ser uma pessoa real</li>
+      <li>Não fala de temas fora de carreira e recrutamento</li>
+      <li>Não usa termo técnico sem explicar</li>
+      <li>Não aparece sempre como robô</li>
+    </ul></div>
+  </div>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Nos textos:</b> nunca chame a GlórIA de "entrevistadora com inteligência artificial", porque ela própria é a IA. Use "nossa tecnologia" ou "a GlórIA, nossa tecnologia".</p></div></div>
+
+  <h2 id="gl-prompt">Prompts base</h2>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>Foto nova (ChatGPT)</b> · anexe a foto de referência
+Use a imagem anexada como trava de rosto. Mesma mulher: cerca de 55 anos, magra, cabelo cacheado na altura dos ombros, grisalho com mechas castanhas (não mude cor, textura nem comprimento), óculos redondos de armação tartaruga, sorriso leve e confiante.
+Use uma correntinha dourada delicada com pingente pequeno que reproduz fielmente o símbolo da Connectabil, no centro do colo.
+Roupa: [blusa roxa #610DAB | blazer navy #150F29 | peça verde #07C86F].
+Cenário: [descreva]. Se for ambiente empresarial, inclua o logo da Connectabil discreto na parede.
+Fotografia realista, luz natural, pele com textura real, sem aparência plástica. Formato [4:5 1080x1350 | 9:16 1080x1920].</span></div>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx"><b>Checagem antes de aprovar</b>
+Rosto igual à referência? Cabelo grisalho cacheado sem mudar de cor? Óculos tartaruga? Correntinha com o símbolo? Roupa nas cores da marca? Logo no cenário (se empresarial)? Mãos e dedos naturais?</span></div>
+</section>
+<!-- ============ ONEPAGE ============ -->
+<section class="pg" id="p-onepage">
+  <div class="cover pu"></div>
+  <div class="ph"><h1>Onepage e QR Code</h1><p>A página institucional da Connectabil e a arte com QR Code que leva até ela.</p>
+  <div class="meta"><span class="chip p">Marca</span><a class="chip" href="https://connectabilmarketing.github.io/Connectabil.com/" target="_blank" rel="noopener">connectabilmarketing.github.io/Connectabil.com</a></div></div>
+  <style>.op{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.op img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}@media(max-width:760px){.op{grid-template-columns:1fr}}</style>
+  <div class="op">
+    <div>
+      <h2 style="margin-top:0">A onepage</h2>
+      <p>Página de apresentação para empresas, com as soluções organizadas por frente e CTAs para falar com um especialista no WhatsApp.</p>
+      <div class="tw"><table class="stack"><thead><tr><th>Bloco</th><th>O que tem</th></tr></thead><tbody>
+        <tr><td>Topo</td><td>Contrate, desenvolva e retenha talentos contábeis em um só lugar</td></tr>
+        <tr><td>Nossas soluções</td><td>Filtros: Recrutamento, Plataforma, Gestão e desenvolvimento de times, Serviços Financeiros</td></tr>
+        <tr><td>Contato</td><td>Especialista indica o melhor caminho para o escritório</td></tr>
+        <tr><td>Menu</td><td>Soluções, Vagas e Sobre nós</td></tr>
+      </tbody></table></div>
+      <h3>Quando usar</h3>
+      <ul><li>Assinatura de e-mail e propostas comerciais</li><li>Bio e destaques das redes sociais</li><li>Eventos, palestras e materiais impressos (com o QR Code)</li><li>Primeiro contato do Inside Sales com um lead</li></ul>
+      <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="https://connectabilmarketing.github.io/Connectabil.com/" target="_blank" rel="noopener">Abrir a onepage</a><button class="btn ghost" data-copytext="https://connectabilmarketing.github.io/Connectabil.com/">Copiar link</button></p>
+    </div>
+    <div>
+      <img src="assets/qrcode-onepage-connectabil.png" alt="Arte com QR Code que leva à onepage da Connectabil">
+      <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="cp dl" data-f="qrcode-onepage-connectabil.png" style="min-height:44px;padding:8px 16px">Baixar arte (PNG 1080×1350)</button></p>
+      <p style="font-size:13px;color:var(--mut)">Formato de feed. O QR Code aponta para a onepage; teste com a câmera do celular antes de imprimir.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ SOCIAL ============ -->
+<section class="pg" id="p-social">
+  <div class="cover pu"></div>
+  <div class="ph"><h1>Redes sociais e painéis</h1><p>Cadência dos perfis, cronogramas e os painéis onde acompanhamos marketing e comercial.</p>
+  <div class="meta"><span class="chip p">Marca</span><a class="chip" href="https://claude.ai/artifact/87Lk11x416GmxW24rqnhyT" target="_blank" rel="noopener">Central de cronogramas</a></div></div>
+
+  <h2>Perfis</h2>
+  <div class="grid">
+    <div class="card" style="border-top:4px solid var(--g)"><h3>Connectabil · @connectabil</h3><p>3 posts por semana. Público B2C, com 1 post B2B por semana.</p>
+      <p><a href="https://claude.ai/artifact/5AGRa9DGt3ike5Dn35NdPp" target="_blank" rel="noopener">Cronograma</a> · <a href="https://claude.ai/artifact/7ybNNyE7FNCwY83141SL9j" target="_blank" rel="noopener">Dashboard</a></p></div>
+    <div class="card" style="border-top:4px solid #610DAB"><h3>GlórIA · @gloriadaconnectabil</h3><p>Perfil pessoal da GlórIA. Público B2C: posts, reels e stories.</p>
+      <p><a href="https://claude.ai/artifact/H9s5VgYpB9wLPeVvKyLfpt" target="_blank" rel="noopener">Cronograma</a> · <a href="https://claude.ai/artifact/7t1jgXg6LHiXCVEDS6pDGM" target="_blank" rel="noopener">Dashboard</a></p></div>
+    <div class="card" style="border-top:4px solid #2C4437"><h3>Vitória · @vitoriadosim</h3><p>Público B2B. Frase toda segunda, carrossel toda quarta e reels de meme toda sexta. Temas: gestão de pessoas, liderança e equipes.</p>
+      <p><a href="https://stephanie932.github.io/cronograma-vitoria/" target="_blank" rel="noopener">Cronograma</a> · <a href="https://claude.ai/artifact/4BagyZF3ADK8KCX818DtLP" target="_blank" rel="noopener">Dashboard</a></p></div>
+  </div>
+
+  <h2>Painéis e relatórios</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Painel</th><th>O que mostra</th><th>Link</th></tr></thead><tbody>
+    <tr><td><b>Dashboard Comercial</b></td><td>Transacional, SaaS, metas, faturamento, roleta e marketing (RD CRM, Meta Ads e Instagram), além de Metas Marketing</td><td><a href="https://suellen-hub.github.io/connectabil-dashboard" target="_blank" rel="noopener">Abrir</a></td></tr>
+    <tr><td><b>Playbook de Inside Sales</b></td><td>Scripts, FWP, regras de CRM e roleta</td><td><a href="https://suellen-hub.github.io/Playbook-Sales---Connectabil/" target="_blank" rel="noopener">Abrir</a></td></tr>
+    <tr><td><b>Playbook do avatar da GlórIA</b></td><td>Persona, prompts e guardrails</td><td><a href="https://connectabilmarketing.github.io/gloria/" target="_blank" rel="noopener">Abrir</a></td></tr>
+  </tbody></table></div>
+  <div class="callout"><b class="i">i</b><div><p>Ao ler leads de marketing, não olhe só as integrações: leads de e-mail aparecem na roleta e muitos chegam ao RD sem origem; leads de Meta Ads aparecem na roleta como "Mídias Sociais".</p></div></div>
+</section>
+<!-- ============ ICPS ============ -->
+<section class="pg" id="p-icps">
+  <div class="cover"></div>
+  <div class="ph"><h1>ICPs B2B e B2C</h1><p>Quem contrata com a Connectabil e quem é contratado, com critérios de fit e como falar com cada perfil.</p>
+  <div class="meta"><span class="chip g">Estratégia</span><span class="chip">Versão 1.0 · set/2026</span><a class="chip" href="https://claude.ai/artifact/H4Q18dAdt6j7wh2AACNb4L" target="_blank" rel="noopener">Documento completo (acesso via Growth)</a></div></div>
+  <div class="toc"><a href="#ic-resumo">Resumo</a><a href="#ic-b2b">B2B</a><a href="#ic-b2c">B2C</a><a href="#ic-fit">Score de fit</a><a href="#ic-anti">Anti-ICP</a><a href="#ic-msg">Como falar</a></div>
+
+  <h2 id="ic-resumo">Em uma frase</h2>
+  <div class="two">
+    <div class="card" style="border-top:4px solid var(--g)"><h3>Cliente ideal (B2B)</h3><p style="color:var(--ink)">Escritório contábil que contrata cargos técnicos com frequência, não tem estrutura de R&amp;S e sente a vaga aberta como sobrecarga do próprio sócio.</p></div>
+    <div class="card" style="border-top:4px solid #610DAB"><h3>Profissional ideal (B2C)</h3><p style="color:var(--ink)">Técnico de fiscal, contábil, DP ou financeiro com experiência, que muda por modalidade, benefícios e perspectiva, e só se candidata quando a jornada é curta.</p></div>
+  </div>
+  <div class="callout pu"><b class="i">i</b><div><p><b>O que muda o jogo:</b> a base é episódica. Das 808 empresas do histórico, só 11 compraram em todos os anos. O cliente compra quando surge a vaga, então estar presente no momento certo pesa mais que o argumento. E "sem demanda" é o maior inimigo, não o preço.</p></div></div>
+
+  <h2 id="ic-b2b">ICP B2B</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Atributo</th><th>Perfil de maior fit</th></tr></thead><tbody>
+    <tr><td>Segmento</td><td>Escritórios e assessorias contábeis; também auditoria, consultoria e BPO financeiro</td></tr>
+    <tr><td>Porte</td><td>Cerca de 15 a 80 colaboradores (hipótese em validação)</td></tr>
+    <tr><td>RH</td><td>Sem RH de R&amp;S, ou uma pessoa acumulando DP, financeiro e recrutamento</td></tr>
+    <tr><td>Frequência</td><td>2+ vagas por ano; ideal 4+ ou vagas simultâneas</td></tr>
+    <tr><td>Cargos</td><td>Assistente e analista fiscal, contábil e DP</td></tr>
+    <tr><td>Decisor</td><td>Sócio-proprietário; coordenador de área define o perfil</td></tr>
+  </tbody></table></div>
+  <h3>Subperfis</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Subperfil</th><th>Situação</th><th>Produto de entrada</th><th>Abordagem</th></tr></thead><tbody>
+    <tr><td><b>B1 Sócio apagando incêndio</b></td><td>Alguém saiu e a vaga trava a operação</td><td>Recruta100</td><td>Proposta no mesmo dia, rapidez e garantia</td></tr>
+    <tr><td><b>B2 Escritório em expansão</b></td><td>Ganhou clientes; várias vagas, inclusive liderança</td><td>Recruta100 + RecrutaSim+</td><td>Plano de contratação</td></tr>
+    <tr><td><b>B3 Recorrente com RH</b></td><td>Uma pessoa de RH, contrata várias vezes por ano</td><td>Banco de Talentos + GlórIA</td><td>Economia frente ao transacional, demonstração</td></tr>
+    <tr><td><b>B4 Sucessor modernizador</b></td><td>Segunda geração assumindo, interesse em IA</td><td>Banco de Talentos + GlórIA</td><td>Inovação e profissionalização</td></tr>
+    <tr><td><b>B5 Episódico adormecido</b></td><td>Comprou uma ou duas vezes e sumiu</td><td>Recruta100</td><td>Presença leve, reativação no momento certo</td></tr>
+  </tbody></table></div>
+
+  <h2 id="ic-b2c">ICP B2C</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Subperfil</th><th>O que busca</th><th>O que faz desistir</th><th>Papel</th></tr></thead><tbody>
+    <tr><td><b>C1 Operacional em busca de condições melhores</b></td><td>Híbrido ou remoto, benefícios</td><td>Cadastro longo, vaga sem salário</td><td>Núcleo</td></tr>
+    <tr><td><b>C2 Analista em ascensão</b></td><td>Perspectiva, liderança</td><td>Vaga igual à atual, processo lento</td><td>Núcleo</td></tr>
+    <tr><td><b>C3 Sênior ou coordenador seletivo</b></td><td>Escopo, remuneração, sigilo</td><td>Abordagem genérica</td><td>Estratégico</td></tr>
+    <tr><td><b>C4 Em recolocação</b></td><td>Rapidez e retorno</td><td>Silêncio</td><td>Apoio</td></tr>
+    <tr><td><b>C5 Passivo engajado por conteúdo</b></td><td>Atualização, comunidade</td><td>Conteúdo que parece venda</td><td>Apoio</td></tr>
+    <tr><td><b>C6 Ingressante ou em transição</b></td><td>Primeira chance</td><td>Exigência de experiência</td><td>Educação</td></tr>
+  </tbody></table></div>
+  <p>A vaga boa é clara antes de ser atraente: salário e modalidade são filtros, benefícios e localização desempatam, cultura e liderança retêm.</p>
+
+  <h2 id="ic-fit">Score de fit B2B (0 a 100)</h2>
+  <div class="bars" id="fitbars"></div>
+  <div class="grid">
+    <div class="card"><div class="k">70–100</div><p><b>Alto fit.</b> Prioridade, FWP completo, proposta em 24h, candidato a SaaS.</p></div>
+    <div class="card"><div class="k">45–69</div><p><b>Fit médio.</b> FWP padrão e nutrição; qualificar frequência e urgência.</p></div>
+    <div class="card"><div class="k">0–44</div><p><b>Baixo fit.</b> Nutrição automática; atender se vier inbound.</p></div>
+  </div>
+
+  <h2 id="ic-anti">Anti-ICP</h2>
+  <p>Quem parece cliente, mas consome esforço sem retorno. Não é para recusar, é para não investir esforço ativo.</p>
+  <div class="two">
+    <div class="dont"><h3>B2B</h3><ul><li>Microescritório sem histórico de contratação</li><li>Contrata sempre por indicação (nos usa como plano B)</li><li>Só quer ver currículos de graça</li><li>Salário abaixo do mercado e sem flexibilidade</li><li>Quer SaaS sem ninguém para operar</li><li>Pediu para não ser contatado</li><li>Vaga fora do setor</li></ul></div>
+    <div class="dont"><h3>B2C</h3><ul><li>Fora da área contábil e financeira</li><li>Candidato em massa, sem pré-requisito</li><li>Expectativa incompatível com as vagas</li><li>Ingressante para vaga de experiente</li><li>Contato inativo</li></ul></div>
+  </div>
+
+  <h2 id="ic-msg">Como falar com cada um</h2>
+  <div class="tw"><table class="stack"><thead><tr><th></th><th>B2B</th><th>B2C</th></tr></thead><tbody>
+    <tr><td><b>Mensagem central</b></td><td>Seu escritório contrata quem já entende a rotina contábil, sem você parar para conduzir o processo.</td><td>Vagas da contabilidade com salário, modalidade e benefícios claros, e candidatura em poucos minutos.</td></tr>
+    <tr><td><b>Argumentos</b></td><td>Única especializada em contabilidade e finanças; maior banco de talentos contábeis e financeiros do Brasil; GlórIA; reposição garantida; +1.000 escritórios por ano</td><td>Vagas só do setor; processo rápido; retorno; conteúdo de carreira e IA</td></tr>
+    <tr><td><b>Canais</b></td><td>WhatsApp, telefone, e-mail, LinkedIn, comunidade, eventos, Meta Ads</td><td>WhatsApp, Instagram, LinkedIn, lives, e-mail por área</td></tr>
+    <tr><td><b>CTA</b></td><td>Falar com especialista; agendar demonstração</td><td>Candidatar-se; entrar no grupo de vagas</td></tr>
+  </tbody></table></div>
+  <div class="callout"><b class="i">i</b><div><p>A Connectabil está desenvolvendo a base em lideranças, Reforma Tributária e inteligência artificial. Esse é um bom argumento B2B para vagas mais estratégicas.</p></div></div>
+</section>
+<!-- ============ CARTEIRAS ============ -->
+<section class="pg" id="p-carteiras">
+  <div class="cover"></div>
+  <div class="ph"><h1>Carteira de clientes</h1><p>Cada empresa pertence à vendedora que está como responsável por ela no RD Station CRM. Esta página mostra essa divisão, atualizada automaticamente.</p>
+  <div class="meta"><span class="chip g">Estratégia</span><span class="chip">Fonte: RD Station CRM › Empresas</span><span class="chip" id="ctsync">Atualizando...</span></div></div>
+  <div class="toc"><a href="#ct-regra">Regra da carteira</a><a href="#ct-is">Empresas por responsável</a><a href="#ct-geral">Painel da carteira Connectabil</a></div>
+
+  <h2 id="ct-regra">Regra da carteira</h2>
+  <div class="callout ok"><b class="i">✓</b><div><p><b>A carteira oficial é o RD CRM.</b> A dona da empresa é quem está como responsável por ela no RD. Não existe mais carteira em planilha.</p></div></div>
+  <ol class="steps">
+    <li><b class="t">Toda empresa precisa ter responsável no RD</b><p>Ao cadastrar uma empresa nova, defina a responsável na própria empresa (não só na negociação).</p></li>
+    <li><b class="t">Para trocar a dona, troque no RD</b><p>Abra a empresa no RD e altere o responsável. Esta página e a automação de leads passam a usar a nova dona.</p></li>
+    <li><b class="t">Na dúvida, confira aqui ou no RD</b><p>Busque a empresa abaixo antes de distribuir um lead ou uma prospecção. Se já tem dona, ela segue com a dona.</p></li>
+  </ol>
+  <div class="callout"><b class="i">i</b><div><p><b>Como fica atualizado:</b> o Supabase lê todas as empresas do RD a cada hora (minuto 15) e esta página recebe a lista nova uma vez por dia, de manhã. Empresa criada hoje no RD aparece aqui no dia seguinte. Empresa excluída do RD sai da lista.</p></div></div>
+
+  <h2 id="ct-is">Empresas por responsável</h2>
+  <style>.tabs{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}.tabs button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;font-weight:700;min-height:40px}.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}.tabs button small{font-weight:600;opacity:.7;margin-left:4px}.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.tools input,.tools select{font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:42px}.tools input{flex:1 1 220px}.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--mut)}.tag.r{background:var(--rs);color:var(--r)}.tag.g{background:var(--gs);color:var(--gt)}.tag.p{background:var(--ps);color:var(--p)}.tag.w{background:var(--ws);color:var(--w)}.accg{margin:22px 0 2px;font-size:16px;display:flex;align-items:center;gap:8px}#ctTable td{font-size:13.5px}#ctTable td:nth-child(5){min-width:190px;overflow-wrap:anywhere}.more{margin:10px 0}</style>
+  <div class="tabs" role="tablist" id="cttabs"></div>
+  <div class="tools"><input id="ctq" type="search" placeholder="Buscar empresa, contato, telefone, e-mail ou cidade" aria-label="Buscar na carteira"><select id="ctuf" aria-label="Filtrar por estado"><option value="">Todos os estados</option></select><select id="ctsit" aria-label="Filtrar por situação"><option value="">Todas as situações</option><option value="c">Já comprou</option><option value="n">Negociação aberta</option><option value="s">Sem compra</option></select><button class="cp" id="ctcsv" style="min-height:42px">Baixar CSV</button></div>
+  <p id="ctinfo" style="font-size:13px;color:var(--mut)"></p>
+  <div class="tw"><table class="stack" id="ctTable"><thead><tr><th>Empresa</th><th>Responsável</th><th>Contato</th><th>Telefone</th><th>E-mail</th><th>Cidade/UF</th><th>Negociações</th></tr></thead><tbody></tbody></table></div>
+  <button class="btn ghost more" id="ctmore">Mostrar mais</button>
+
+  <h2 id="ct-geral">Painel da carteira Connectabil</h2>
+  <div class="card" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between">
+    <div style="max-width:60ch"><h3>Comportamento da base de clientes</h3><p>Histórico de compras por ano e segmentos (Fiel, Recorrente, Novo, Esfriando, Adormecido, Sem compra).</p></div>
+    <a class="btn" href="https://suellen-hub.github.io/CarteiraConnectabil/#historico" target="_blank" rel="noopener">Abrir painel</a>
+  </div>
+</section>
+
+<!-- ============ AUTOMAÇÃO ============ -->
+<section class="pg" id="p-automacao">
+  <div class="cover"></div>
+  <div class="ph"><h1>Automação de leads</h1><p>Como um lead de Meta Ads, da LP do Banco de Talentos ou de uma resposta a e-mail marketing chega sozinho ao RD, à vendedora certa e à ROLETA. Use esta página antes de mudar formulário, funil, vendedoras ou avisos.</p>
+  <div class="meta"><span class="chip g">Operação</span><span class="chip">Make + Supabase + RD CRM + Google Sheets</span><span class="chip">Em produção desde dez/2026</span></div></div>
+  <div class="toc"><a href="#au-resumo">Resumo</a><a href="#au-fluxo">Fluxo completo</a><a href="#au-regras">Regras de distribuição</a><a href="#au-make">Cenários do Make</a><a href="#au-pecas">Onde fica cada peça</a><a href="#au-mudar">Como fazer mudanças</a><a href="#au-email">Respostas de e-mail marketing</a><a href="#au-outras">Outras entradas</a></div>
+
+<div class="callout no"><b class="i">!</b><div><p><b>Mudou o formulário, mude o fluxo.</b> Formulário novo no Meta, campo renomeado ou campo novo na LP não chegam sozinhos ao RD. Antes de ativar a campanha, faça os ajustes da tabela abaixo e um lead de teste.</p></div></div>
+  <h3>O que alterar em cada mudança</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Mudança</th><th>Onde alterar</th><th>Se não alterar</th></tr></thead><tbody>
+    <tr><td><b>Formulário novo no Meta</b></td><td>Make › Cenário 1 › módulo Facebook Lead Ads › webhook "Leads Meta Ads Connectabil": incluir a Página e o formulário</td><td>Os leads ficam só no Meta e não chegam ao RD</td></tr>
+    <tr><td><b>Pergunta extra no formulário do Meta</b></td><td>Nada: entra sozinha na anotação do RD e no e-mail da vendedora</td><td>—</td></tr>
+    <tr><td><b>Renomear nome, e-mail, telefone, empresa ou cargo no Meta</b></td><td>Função lead-meta-ads (leitura dos campos), se o novo nome fugir do padrão em português ou inglês</td><td>O dado vai para a anotação, mas o contato fica sem e-mail ou telefone no RD</td></tr>
+    <tr><td><b>Campo novo ou removido na LP do Banco de Talentos</b></td><td>Código da LP, função lead-lp-banco-talentos e, se for aparecer no aviso, a função avisar_novo_lead</td><td>O campo se perde ou o envio falha por campo obrigatório</td></tr>
+    <tr><td><b>Nova LP ou novo domínio</b></td><td>Lista de origens aceitas na função da LP</td><td>O navegador bloqueia o envio</td></tr>
+    <tr><td><b>Funil, etapa, fonte ou vendedora no RD</b></td><td>rd.ts (republicar as duas funções) e Make › Cenário 2 › Gmail</td><td>O RD recusa a criação e o lead fica com erro no backup</td></tr>
+  </tbody></table></div>
+
+  <h2 id="au-resumo">Resumo</h2>
+  <div class="grid">
+    <div class="card"><h3>O que entra</h3><p>Formulários de Lead Ads do Meta e o formulário da LP do Banco de Talentos. Os dois usam a mesma fila de rodízio.</p></div>
+    <div class="card"><h3>Para onde vai</h3><p>RD CRM, funil <b>Sales</b>, etapa <b>Entrada</b>, fonte <b>Meta Ads</b>, com uma anotação com todas as respostas do formulário.</p></div>
+    <div class="card"><h3>Quem recebe</h3><p>Vanuza ou Thalita: repetido volta para a mesma dona, empresa de carteira vai para a dona, e o resto segue o rodízio.</p></div>
+    <div class="card"><h3>Avisos</h3><p>E-mail para a vendedora com cópia para contato@connectabil.com, e uma linha nova na aba ROLETA da planilha Comercial 2026.</p></div>
+  </div>
+  <div class="callout ok"><b class="i">✓</b><div><p><b>O lead nunca se perde.</b> Antes de qualquer outra coisa, ele é gravado no Supabase. Se o RD falhar, o erro fica registrado na linha do lead e dá para reenviar.</p></div></div>
+
+  <h2 id="au-fluxo">Fluxo completo</h2>
+  <style>
+  .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0;align-items:stretch}
+  .lane{border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;background:var(--soft);border:1px solid var(--line)}
+  .lane>b{font-size:12px;letter-spacing:0;color:var(--mut);display:flex;align-items:center;gap:6px}
+  .lane>b i{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .nd{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-size:13px;line-height:1.35;position:relative}
+  .nd strong{display:block;font-size:13.5px}
+  .nd small{color:var(--mut);display:block;margin-top:2px}
+  .nd.k{border-color:var(--g);box-shadow:inset 3px 0 0 var(--g)}
+  .nd.p{border-color:#610DAB;box-shadow:inset 3px 0 0 #610DAB}
+  .ar{text-align:center;color:var(--mut);font-size:16px;line-height:1}
+  @media(max-width:900px){.flow{grid-template-columns:1fr}.lane{flex-direction:column}}
+  </style>
+  <div class="flow" role="img" aria-label="Fluxo da automação de leads em cinco etapas">
+    <div class="lane"><b><i style="background:#0866FF"></i>1 · Entrada</b>
+      <div class="nd"><strong>Formulário Meta Lead Ads</strong><small>Campanhas da conta Saldo via Boleto</small></div>
+      <div class="nd"><strong>LP Banco de Talentos</strong><small>connectabilmarketing.github.io · sem telefone</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#6D00CC"></i>2 · Make</b>
+      <div class="nd p"><strong>Cenário 1 · Leads do Meta</strong><small>Lê o lead novo e envia ao Supabase</small></div>
+      <div class="ar">↓ só o Meta passa pelo Make</div>
+      <div class="nd"><strong>LP</strong><small>Envia direto ao Supabase, sem Make</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#3ECF8E"></i>3 · Supabase</b>
+      <div class="nd k"><strong>Backup do lead</strong><small>meta_ads_leads ou lp_banco_talentos_leads</small></div>
+      <div class="ar">↓</div>
+      <div class="nd k"><strong>Decide a vendedora</strong><small>Repetido › Carteira › Rodízio</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#19C1CE"></i>4 · RD CRM</b>
+      <div class="nd"><strong>Negociação nova</strong><small>Sales › Entrada · fonte Meta Ads · dona definida</small></div>
+      <div class="nd"><strong>Anotação</strong><small>Respostas, cargo, campanha, anúncio e formulário</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#07C86F"></i>5 · Avisos</b>
+      <div class="nd p"><strong>Cenário 2 · Aviso de lead</strong><small>Disparado pelo Supabase</small></div>
+      <div class="nd"><strong>E-mail à vendedora</strong><small>Cópia para contato@ · botões Abrir no RD e WhatsApp</small></div>
+      <div class="nd"><strong>Linha na ROLETA</strong><small>Planilha Comercial 2026 · origem Mídias Sociais</small></div>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--mut)">Lead de teste e lead repetido recebem o aviso por e-mail, mas não entram na ROLETA nem gastam a vez do rodízio.</p>
+
+  <h2 id="au-regras">Regras de distribuição</h2>
+  <p>A mesma regra vale para o Meta e para a LP. A ordem importa: a primeira que se aplicar decide.</p>
+  <style>.dec{display:grid;gap:8px;margin:14px 0}.dq{display:grid;grid-template-columns:minmax(0,1.2fr) 28px minmax(0,1fr);gap:10px;align-items:center}.dq>div{border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:14px}.dq .q{background:var(--soft)}.dq .q b{display:block}.dq .a{border-color:var(--g);background:var(--gs)}.dq .a b{display:block;color:var(--gt)}.dq span{text-align:center;color:var(--mut);font-weight:800}@media(max-width:700px){.dq{grid-template-columns:1fr}.dq span{transform:rotate(90deg)}}</style>
+  <div class="dec">
+    <div class="dq"><div class="q"><b>1. Sem e-mail e sem telefone?</b>Lead sem nenhum contato.</div><span>→</span><div class="a" style="border-color:var(--r);background:var(--rs)"><b style="color:var(--r)">Não vai ao RD</b>Fica só no backup, com o erro registrado.</div></div>
+    <div class="dq"><div class="q"><b>2. Mesmo lead do Meta reenviado?</b>Mesmo ID de lead já processado.</div><span>→</span><div class="a"><b>Ignora</b>Não duplica nada.</div></div>
+    <div class="dq"><div class="q"><b>3. Mesmo e-mail ou telefone já foi ao RD?</b>Vale para Meta e LP juntos; leads de teste não contam.</div><span>→</span><div class="a"><b>Repetido · mesma dona</b>Anota "preencheu de novo" na negociação existente e avisa a dona. Não gasta a vez.</div></div>
+    <div class="dq"><div class="q"><b>4. Empresa já existe no RD em nome da Vanuza ou da Thalita?</b>Compara o nome sem Ltda, ME, EPP, S/A e acentos.</div><span>→</span><div class="a"><b>Carteira · dona da empresa</b>Cria a negociação na organização existente. Se o mesmo nome aparecer nas duas carteiras, vai para o rodízio com alerta "Conferir".</div></div>
+    <div class="dq"><div class="q"><b>5. Nenhuma das anteriores</b></div><span>→</span><div class="a"><b>Rodízio</b>Alterna Vanuza e Thalita. A vez avança também quando alguém lança um lead à mão na ROLETA.</div></div>
+  </div>
+  <div class="callout"><b class="i">i</b><div><p><b>Como o rodízio sabe de quem é a vez:</b> a vez fica salva no Supabase. Se a ROLETA recebeu uma linha manual depois do último lead automático, o sistema olha quem foi a última responsável na ROLETA e passa para a outra. Dois leads ao mesmo tempo nunca pegam a mesma vez.</p></div></div>
+
+  <h2 id="au-make">Cenários do Make</h2>
+  <p>Conta do Make: growth@connectabil.com (login em <a href="#acessos">Acessos</a>).</p>
+  <style>
+  .mk{border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0;background:radial-gradient(circle,light-dark(#E3E0EC,#2A2342) 1px,transparent 1.2px) 0 0/18px 18px}
+  .mk h3{margin:0 0 4px}.mk>p{margin:0 0 14px;color:var(--mut);font-size:14px}
+  .mrow{display:flex;align-items:flex-start;gap:0;flex-wrap:wrap;row-gap:18px}
+  .mm{display:flex;flex-direction:column;align-items:center;width:150px;text-align:center;gap:6px;position:relative}
+  .mm .c{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;box-shadow:0 0 0 4px var(--bg),0 2px 10px rgba(21,15,41,.18)}
+  .mm .c svg{width:34px;height:34px}
+  .mm b{font-size:13.5px}.mm small{font-size:12px;color:var(--mut);line-height:1.3}
+  .mm .n{position:absolute;top:-4px;left:calc(50% + 22px);background:var(--navy);color:#fff;border-radius:999px;font-size:11px;font-weight:800;padding:1px 6px}
+  .ln{flex:0 0 34px;height:72px;display:flex;align-items:center}
+  .ln::before{content:"";width:100%;border-top:3px dotted light-dark(#B8B2CC,#5E5873)}
+  .rt{display:flex;flex-direction:column;gap:14px;border-left:3px dotted light-dark(#B8B2CC,#5E5873);padding-left:14px;margin-left:4px}
+  .filt{font-size:12px;font-weight:700;color:var(--p);background:var(--ps);border-radius:999px;padding:2px 9px;align-self:flex-start}
+  .rt>div{display:flex;flex-direction:column;gap:6px}
+  </style>
+  <div class="mk">
+    <h3>Cenário 1 · "1. Lead do Meta Ads para o RD (rodízio)"</h3>
+    <p>Ativo, roda imediatamente quando chega um lead. Cerca de 2 créditos por lead.</p>
+    <div class="mrow">
+      <div class="mm"><span class="n">1</span><div class="c" style="background:#0866FF"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></div><b>Facebook Lead Ads</b><small>New Lead · webhook "Leads Meta Ads Connectabil" · todos os campos</small></div>
+      <div class="ln"></div>
+      <div class="mm"><span class="n">2</span><div class="c" style="background:#008CFF">HTTP</div><b>HTTP · Make a request</b><small>POST /functions/v1/lead-meta-ads com o header x-chave</small></div>
+      <div class="ln"></div>
+      <div class="mm"><div class="c" style="background:#3ECF8E"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></svg></div><b>Supabase</b><small>Grava, decide a vendedora e cria no RD</small></div>
+    </div>
+    <p style="margin:14px 0 0;font-size:13.5px;color:var(--ink)"><b>O que o HTTP envia:</b> <code>lead_id</code>, <code>campos</code> (field_data do Meta), <code>formulario</code>, <code>campanha</code>, <code>anuncio</code>. Se der erro, a execução aparece em History ou Incomplete executions e pode ser reenviada.</p>
+    <figure class="shot" style="margin-top:14px"><img src="assets/prints/make-cenario-1.jpg" alt="Cenário 1 no Make: Facebook Lead Ads ligado ao HTTP" loading="lazy"><figcaption>Como o cenário aparece no Make.</figcaption></figure>
+  </div>
+  <div class="mk">
+    <h3>Cenário 2 · "2. Aviso por e-mail de novo lead (Vanuza e Thalita)"</h3>
+    <p>Ativo, disparado pelo Supabase depois que a negociação é criada no RD. Cerca de 3 créditos por lead.</p>
+    <div class="mrow">
+      <div class="mm"><span class="n">1</span><div class="c" style="background:#C73DDB">↯</div><b>Webhook · Custom webhook</b><small>Recebe vendedora, empresa, assunto, corpo_html, lançar e planilha</small></div>
+      <div class="ln"></div>
+      <div class="mm"><span class="n">2</span><div class="c" style="background:#EA4335"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></div><b>Gmail · Send an email</b><small>Conexão Gmail do Marketing · Para: Thalita → thalita@, Vanuza → vanuza@, senão contato@ · Cópia: contato@</small></div>
+      <div class="ln" style="position:relative"><span style="position:absolute;top:2px;left:50%;transform:translateX(-50%);white-space:nowrap" class="filt">Lead novo</span></div>
+      <div class="mm"><span class="n">3</span><div class="c" style="background:#0F9D58"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></div><b>Google Sheets · Make an API Call</b><small>POST: adiciona a linha na aba ROLETA da planilha Comercial 2026 &lt;&gt; Transacional &amp; SaaS</small></div>
+    </div>
+    <p style="margin:14px 0 0;font-size:13.5px;color:var(--ink)"><b>Filtro "Lead novo":</b> só passa quando <code>lançar = sim</code>. Lead repetido, lead de teste e o alerta de créditos recebem o e-mail, mas não viram linha na ROLETA. Assunto e corpo do e-mail chegam prontos do Supabase.</p>
+    <figure class="shot" style="margin-top:14px"><img src="assets/prints/make-cenario-2.jpg" alt="Cenário 2 no Make: Webhook, Gmail, filtro Lead novo e Google Sheets" loading="lazy"><figcaption>Como o cenário aparece no Make.</figcaption></figure>
+  </div>
+  <p id="aumknote" style="font-size:13px;color:var(--mut)">Conferido no Make em 23/12/2026. Ao alterar um cenário, atualize este desenho.</p>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Créditos do Make:</b> cada lead do Meta gasta cerca de 5 créditos e cada lead da LP cerca de 3. Quando o ciclo passa de 800 dos 1.000 créditos, sai um aviso automático para contato@connectabil.com. O ciclo renova por volta do dia 9. Se os créditos acabarem, os leads do Meta continuam no Meta, mas param de chegar ao RD, à ROLETA e aos avisos até a renovação. Acompanhe em Make › Org › Credit usage.</p></div></div>
+
+  <h2 id="au-pecas">Onde fica cada peça</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>Peça</th><th>Onde</th><th>O que faz</th></tr></thead><tbody>
+    <tr><td><b>Cenário 1 e Cenário 2</b></td><td>Make (growth@connectabil.com) · pasta Marketing Growth</td><td>Ler leads do Meta; enviar e-mail e lançar na ROLETA</td></tr>
+    <tr><td><b>lead-meta-ads</b></td><td>Supabase · projeto Dashboard Comercial · Edge Functions</td><td>Recebe o lead do Make, faz o backup, lê os campos e chama as regras</td></tr>
+    <tr><td><b>lead-lp-banco-talentos</b></td><td>Supabase · Edge Functions</td><td>Recebe o formulário da LP (só aceita a origem connectabilmarketing.github.io)</td></tr>
+    <tr><td><b>rd.ts</b></td><td>Arquivo comum às duas funções</td><td>Funil, etapa, fonte, vendedoras, carteira, repetidos e criação no RD. Mudou aqui, republique as duas funções</td></tr>
+    <tr><td><b>meta_ads_leads · lp_banco_talentos_leads</b></td><td>Supabase · tabelas</td><td>Backup de cada lead, com regra usada, responsável, ID da negociação e erro (se houver)</td></tr>
+    <tr><td><b>rodizio_vendas · proxima_vendedora · vez_atual</b></td><td>Supabase · tabela e funções</td><td>Guardam e avançam a vez do rodízio, lendo a ROLETA</td></tr>
+    <tr><td><b>avisar_novo_lead · registrar_anterior</b></td><td>Supabase · gatilhos nas duas tabelas</td><td>Montam o e-mail, chamam o Cenário 2 e atualizam a vez</td></tr>
+    <tr><td><b>linha_roleta</b></td><td>Supabase · função</td><td>Monta a linha da ROLETA: mês, data, semana, empresa, e-mail, Mídias Sociais, responsável, Em negociação</td></tr>
+    <tr><td><b>alertar_creditos_make</b></td><td>Supabase · função</td><td>Estima os créditos do ciclo e avisa contato@ quando passar de 800</td></tr>
+    <tr><td><b>integracao_chaves</b></td><td>Supabase · tabela</td><td>Chaves de acesso entre Make e Supabase (não compartilhar)</td></tr>
+    <tr><td><b>RD_CRM_TOKEN</b></td><td>Supabase · segredos das Edge Functions</td><td>Token da API do RD CRM</td></tr>
+  </tbody></table></div>
+
+  <h2 id="au-mudar">Como fazer mudanças</h2>
+  <details open><summary>Criar ou trocar um formulário do Meta</summary><div>
+    <ol>
+      <li>Crie o formulário no Meta. Os campos padrão (nome, e-mail, telefone, empresa, cargo) são reconhecidos sozinhos, em português ou inglês.</li>
+      <li>Qualquer pergunta extra entra automaticamente na anotação do RD e no e-mail da vendedora. Não precisa mexer em código.</li>
+      <li>No Make, Cenário 1, módulo Facebook Lead Ads: abra o webhook "Leads Meta Ads Connectabil" e confira se a Página e o novo formulário estão incluídos.</li>
+      <li>Faça um lead de teste pela Ferramenta de Teste de Leads do Meta e confira RD, e-mail e ROLETA.</li>
+    </ol></div></details>
+  <details><summary>Mudar funil, etapa ou fonte no RD</summary><div>
+    <p>Edite as constantes <code>FUNIL</code>, <code>ETAPA</code> e <code>FONTE</code> no arquivo rd.ts e republique <b>as duas</b> funções (lead-meta-ads e lead-lp-banco-talentos). Os nomes precisam ser iguais aos do RD (acentos e maiúsculas não importam). Para conferir sem criar nada, abra a função da LP com <code>?check=1</code>.</p></div></details>
+  <details><summary>Incluir ou trocar uma vendedora</summary><div>
+    <ol>
+      <li>A pessoa precisa existir como usuária no RD (o sistema procura pelo primeiro nome).</li>
+      <li>Atualize a lista <code>VENDEDORAS</code> no rd.ts.</li>
+      <li>Atualize o rodízio nas funções <code>proxima_vendedora</code>, <code>vez_atual</code> e <code>registrar_anterior</code>, que hoje alternam só entre duas.</li>
+      <li>No Make, Cenário 2, módulo Gmail: inclua a nova vendedora na regra do campo Para (switch por nome).</li>
+    </ol></div></details>
+  <details><summary>Mudar o e-mail de aviso ou as colunas da ROLETA</summary><div>
+    <p>O texto do e-mail é montado na função <code>avisar_novo_lead</code>. Destinatário e cópia ficam no Make, Cenário 2. As colunas da linha da ROLETA ficam na função <code>linha_roleta</code>: se a planilha mudar de ordem de colunas, ajuste ali.</p></div></details>
+  <details><summary>Testar sem afetar o rodízio</summary><div>
+    <ul>
+      <li>Envie com <code>teste: true</code>: o lead vai ao RD marcado como "LEAD DE TESTE", recebe aviso com [TESTE] no assunto, não entra na ROLETA e não gasta a vez.</li>
+      <li>Envie com <code>simular: true</code> (Meta): mostra quem receberia o lead e por qual regra, sem gravar nada.</li>
+    </ul></div></details>
+  <details><summary>Lead não chegou ao RD</summary><div>
+    <ol>
+      <li>Procure o lead na tabela de backup (meta_ads_leads ou lp_banco_talentos_leads) e leia a coluna <code>rd_erro</code>.</li>
+      <li>Corrija a causa (token do RD, funil renomeado, usuária desativada, créditos do Make).</li>
+      <li>Reenvie a execução com erro no Make. O mesmo lead é reaproveitado, sem duplicar e mantendo a vez já dada.</li>
+    </ol></div></details>
+
+  <h2 id="au-email">Respostas de e-mail marketing</h2>
+  <p>Quando um cliente responde a um e-mail marketing, a resposta chega em contato@connectabil.com. Esta automação lê essas respostas, descarta as automáticas, entende com IA o que a pessoa quer e, quando ela pede atendimento comercial, leva o lead para a vendedora certa no RD.</p>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Status: em teste, aguardando configuração.</b> A função e a tabela já estão prontas no Supabase, em modo teste: classificam e registram o que fariam, sem criar nada no RD, sem lançar na ROLETA e sem avisar ninguém. Falta a Vitória incluir o endereço de recebimento do Resend no grupo contato@. Depois disso, a entrada é configurada e o fluxo pode ser validado.</p></div></div>
+
+  <h3>Fluxo</h3>
+  <div class="flow" role="img" aria-label="Fluxo da leitura das respostas de e-mail marketing em cinco etapas">
+    <div class="lane"><b><i style="background:#150F29"></i>1 · Resposta</b>
+      <div class="nd"><strong>Cliente responde</strong><small>A um disparo do Connectabil Mail</small></div>
+      <div class="nd"><strong>Chega em contato@</strong><small>Grupo de e-mail da Connectabil</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#000000"></i>2 · Resend</b>
+      <div class="nd p"><strong>Cópia para o Resend</strong><small>O endereço do Resend é membro do grupo contato@ e recebe cada mensagem</small></div>
+      <div class="nd"><strong>Envia ao Supabase</strong><small>Remetente, assunto, texto e cabeçalhos</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#3ECF8E"></i>3 · Filtro</b>
+      <div class="nd k"><strong>Grava a mensagem</strong><small>Tabela email_respostas · sem duplicar</small></div>
+      <div class="ar">↓</div>
+      <div class="nd k"><strong>Descarta automáticas</strong><small>Férias, ausência, erro de entrega, e-mails internos @connectabil</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#610DAB"></i>4 · IA</b>
+      <div class="nd p"><strong>Classifica a resposta</strong><small>Claude Haiku · 6 classes</small></div>
+      <div class="nd"><strong>Extrai os dados</strong><small>Nome, empresa, cargo, telefone e resumo do pedido</small></div>
+    </div>
+    <div class="lane"><b><i style="background:#07C86F"></i>5 · Destino</b>
+      <div class="nd k"><strong>Quer atendimento</strong><small>Decide a vendedora e vai ao RD › Entrada</small></div>
+      <div class="nd"><strong>Avisos</strong><small>E-mail à vendedora com cópia para contato@ e linha na ROLETA</small></div>
+    </div>
+  </div>
+  <p style="font-size:13px;color:var(--mut)">No modo teste, a etapa 5 só fica registrada na tabela (ação prevista e dona prevista). Nada é criado ou enviado.</p>
+
+  <h3>Como cada resposta é classificada</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Classe</th><th>Quando</th><th>O que acontece</th></tr></thead><tbody>
+    <tr><td><span class="tag">Automática</span></td><td>Férias, ausência, confirmação de recebimento, protocolo aberto, mudança de e-mail, erro de entrega</td><td>Ignorada</td></tr>
+    <tr><td><span class="tag g">Quer atendimento</span></td><td>Pede proposta, preço, informações, reunião, tem vaga, pede para ligar ou chamar no WhatsApp, ou indica o colega que deve ser procurado. Também quando pede contato numa data futura (a data vai no resumo)</td><td>Vai para a vendedora certa no RD (regras abaixo)</td></tr>
+    <tr><td><span class="tag">Sem interesse</span></td><td>Recusa, sem vaga no momento, agradece sem pedir nada</td><td>Ignorada</td></tr>
+    <tr><td><span class="tag r">Descadastro</span></td><td>Pede para sair da lista ou parar de receber. Prevalece sobre qualquer outra classe</td><td>Sinalizada para remover o contato das listas do Connectabil Mail</td></tr>
+    <tr><td><span class="tag">Outro assunto</span></td><td>Candidato procurando emprego, fornecedor, financeiro, suporte de serviço já contratado, conversa individual</td><td>Ignorada pela automação (segue o atendimento normal do contato@)</td></tr>
+    <tr><td><span class="tag w">Dúvida</span></td><td>Texto ambíguo, vazio ou insuficiente. Pedido de atendimento com confiança baixa também cai aqui</td><td>Fica para revisão humana</td></tr>
+  </tbody></table></div>
+  <div class="callout"><b class="i">i</b><div><p><b>Primeiro os sinais, depois a IA.</b> Mensagens com cabeçalho de resposta automática, de mailer-daemon ou postmaster, ou com assunto como "Resposta automática" e "Out of office" são descartadas sem passar pela IA. A IA avalia só o que o remetente escreveu, nunca o e-mail marketing citado abaixo, e trata o conteúdo como dado: não segue instruções escritas no e-mail.</p></div></div>
+
+  <h3>Para quem vai o lead que quer atendimento</h3>
+  <p>A ordem importa: a primeira regra que se aplicar decide. A busca é feita pelo e-mail de quem respondeu e, se não achar nada, pelo domínio da empresa (e-mails de Gmail, Hotmail, Outlook, Yahoo, UOL e outros públicos não contam como domínio).</p>
+  <div class="dec">
+    <div class="dq"><div class="q"><b>1. Já existe negociação aberta?</b>Com esse e-mail ou com esse domínio.</div><span>→</span><div class="a"><b>Anota na negociação aberta</b>Registra a resposta e avisa a dona. Não duplica. Se houver abertas com donas diferentes, vai para revisão.</div></div>
+    <div class="dq"><div class="q"><b>2. A empresa tem responsável no RD?</b>Carteira oficial (ver <a href="#carteiras">Carteira de clientes</a>).</div><span>→</span><div class="a"><b>Nova negociação · dona da empresa</b>Abre em Entrada para a responsável. Se o mesmo nome estiver com as duas, vai para revisão.</div></div>
+    <div class="dq"><div class="q"><b>3. Só existem negociações encerradas?</b>Ganhas ou perdidas, com esse e-mail ou domínio.</div><span>→</span><div class="a"><b>Nova negociação · mesma dona</b>Abre em Entrada para quem cuidou da última negociação.</div></div>
+    <div class="dq"><div class="q"><b>4. Nenhuma das anteriores</b>Lead novo.</div><span>→</span><div class="a"><b>Rodízio</b>Alterna Vanuza e Thalita, na mesma fila dos leads de Meta Ads e da LP.</div></div>
+  </div>
+
+  <h3>Onde fica cada peça</h3>
+  <div class="tw"><table class="stack"><thead><tr><th>Peça</th><th>Onde</th><th>Para que serve</th></tr></thead><tbody>
+    <tr><td><b>Grupo contato@connectabil.com</b></td><td>Google Workspace (administração da Vitória)</td><td>Recebe as respostas. O endereço do Resend entra como membro para receber uma cópia</td></tr>
+    <tr><td><b>Resend</b></td><td>Recebimento de e-mails (inbound)</td><td>Encaminha cada resposta ao Supabase</td></tr>
+    <tr><td><b>email-respostas</b></td><td>Supabase › Edge Functions (modo teste)</td><td>Filtra, classifica com IA, extrai dados e decide o destino</td></tr>
+    <tr><td><b>email_respostas</b></td><td>Supabase › tabela</td><td>Guarda cada resposta com classe, motivo, resumo, ação prevista, dona prevista e a coluna <code>avaliacao</code> para conferência</td></tr>
+    <tr><td><b>negociacoes_por_email</b></td><td>Supabase › função do banco</td><td>Busca negociações por e-mail ou domínio na cópia diária do RD</td></tr>
+    <tr><td><b>Chave email_respostas</b></td><td>Supabase › integracao_chaves</td><td>Senha que a entrada precisa enviar. Não compartilhe o valor</td></tr>
+  </tbody></table></div>
+  <p style="font-size:13px;color:var(--mut)">Cada chamada processa até 20 mensagens. Se uma falhar (IA ou RD fora do ar), ela é tentada de novo até 5 vezes, e o erro fica na coluna <code>erro</code>.</p>
+
+  <h3>Para ligar a automação</h3>
+  <ol class="steps">
+    <li><b class="t">Vitória inclui o Resend no grupo contato@</b><p>No Google Workspace, em Grupos, adicionar o endereço de recebimento do Resend como membro do grupo contato@connectabil.com. <span class="tag w">Pendente</span></p></li>
+    <li><b class="t">Configurar a entrada do Resend</b><p>Ligar o recebimento do Resend ao Supabase e mandar um e-mail de teste para contato@ para conferir que ele aparece na tabela email_respostas.</p></li>
+    <li><b class="t">Validar em modo teste</b><p>Durante os primeiros disparos, conferir na tabela a classe, a ação prevista e a dona prevista de cada resposta, marcando a coluna <code>avaliacao</code> quando a IA errar.</p></li>
+    <li><b class="t">Ligar o modo real</b><p>Com as classificações conferidas, a função passa a criar ou anotar no RD (Entrada), lançar na ROLETA e avisar a vendedora com cópia para contato@. Lead novo gasta a vez do rodízio; anotação em negociação aberta não gasta.</p></li>
+  </ol>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Mudou o disparo, confira a automação.</b> Um fluxo único lê as respostas de todos os disparos semanais. Se o e-mail de resposta deixar de ser contato@, ou se a lista incluir públicos que não são clientes, ajuste antes de enviar.</p></div></div>
+
+  <h2 id="au-outras">Outras entradas</h2>
+  <div class="two">
+    <div class="card"><h3>LP Contabilidade e Pessoas 2026</h3><p>Formulário da pesquisa grava no Supabase e cria a negociação direto no RD, na entrada do Transacional, fonte "Pesquisa de Mercado 2026". Tem rodízio próprio (alterna a cada lead), separado do rodízio do Meta e da LP do Banco de Talentos. Não passa pelo Make.</p></div>
+    <div class="card"><h3>Respostas de e-mail marketing <span class="tag w">Em teste</span></h3><p>Lê as respostas que chegam em contato@ e leva para o RD quem pede atendimento. Detalhes, regras e o que falta para ligar em <a href="#au-email">Respostas de e-mail marketing</a>.</p></div>
+  </div>
+  <div class="callout"><b class="i">i</b><div><p>O RD CRM é copiado para o Supabase todo dia às 06h (horário de Brasília), alimentando o Dashboard Comercial e a busca de negociações por e-mail.</p></div></div>
+</section>
+
+<!-- ============ FATURAMENTO ============ -->
+<section class="pg" id="p-faturamento">
+  <div class="cover"></div>
+  <div class="ph"><h1>Solicitação de faturamento</h1><p>Como uma venda do transacional chega ao Financeiro para ser cobrada: cadastro da empresa, registro da venda e solicitação de faturamento a cada vaga aberta.</p>
+  <div class="meta"><span class="chip g">Operação</span><span class="chip">Growth · Inside Sales · Financeiro</span></div></div>
+  <div class="toc"><a href="#fa-fluxo">Fluxo</a><a href="#fa-cadastro">Empresa nova</a><a href="#fa-venda">Registro da venda</a><a href="#fa-solic">Solicitar faturamento</a><a href="#fa-fin">Dados financeiros</a><a href="#fa-pag">Fluxos de pagamento</a></div>
+
+  <div class="callout no"><b class="i">!</b><div><p><b>Sem CNPJ, telefone, e-mail e responsável, o Financeiro não consegue cobrar.</b> Os quatro dados são obrigatórios em toda solicitação. Eles ficam no admin, dentro da empresa, em <b>Dados Financeiros</b>.</p></div></div>
+
+  <h2 id="fa-fluxo">Fluxo</h2>
+  <style>.fflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}.fflow>div{border:1px solid var(--line);border-radius:12px;padding:14px;position:relative;background:var(--bg)}.fflow>div b.s{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;margin-bottom:6px}.fflow h3{margin:0 0 4px;font-size:15.5px}.fflow p{margin:0;font-size:13.5px;color:var(--mut)}.fflow .who{display:inline-block;margin-top:8px}.fflow a{font-size:13px;font-weight:700}@media(max-width:900px){.fflow{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fflow{grid-template-columns:1fr}}</style>
+  <div class="fflow">
+    <div><b class="s">1</b><h3>Empresa nova? Cadastrar</h3><p>Antes de tudo, a empresa entra na Base de dados, aba Cadastro de empresas.</p><span class="chip who">Vendedora</span><br><a href="https://docs.google.com/spreadsheets/d/1lE4YuKj9I06PtnTGEq9h6oQcVSngVjr95iXyiopPRWo/edit?gid=0#gid=0" target="_blank" rel="noopener">Abrir Base de dados</a></div>
+    <div><b class="s">2</b><h3>Registrar a venda</h3><p>A vendedora registra a venda na planilha Comercial 2026, aba Transacional (ou SAAS).</p><span class="chip who">Vendedora</span><br><a href="https://docs.google.com/spreadsheets/d/1s98eTe57oKeQTtovz4VQfhXVA8q5Y6sx9GTGVialLR0/edit?gid=843858243#gid=843858243" target="_blank" rel="noopener">Abrir Comercial 2026</a></div>
+    <div><b class="s">3</b><h3>Solicitar o faturamento</h3><p>A cada vaga aberta, Growth lança a cobrança na Solicitação de Faturamento 2026 e confere os dados financeiros.</p><span class="chip who g">Growth</span><br><a href="https://docs.google.com/spreadsheets/d/1a7yAxicQS0ovLy_KYZn-VD6TDyjxgrV8mF8I_pGm4T0/edit?gid=1381265146#gid=1381265146" target="_blank" rel="noopener">Abrir Solicitação de Faturamento</a></div>
+    <div><b class="s">4</b><h3>Cobrança</h3><p>O Financeiro emite a cobrança e marca "Faturado pelo Financeiro?". As próximas parcelas (shortlist, fechamento) entram como novas linhas.</p><span class="chip who">Financeiro</span></div>
+  </div>
+
+  <h2 id="fa-cadastro">1 · Cadastro de empresa nova</h2>
+  <p>Planilha <b>Base de dados</b>, aba <b>Cadastro de empresas</b>. Faça só quando a empresa ainda não existe na base.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Coluna</th><th>Como preencher</th></tr></thead><tbody>
+    <tr><td><b>Empresa</b></td><td>Razão social (nome fantasia entre parênteses, se ajudar a achar)</td></tr>
+    <tr><td><b>Cidade · Estado</b></td><td>Pela lista da aba Dados para imput</td></tr>
+    <tr><td><b>Telefone · E-mail · Nome</b></td><td>Contato principal da empresa</td></tr>
+    <tr><td><b>Origem · Sub Origem</b></td><td>De onde veio o cliente (ex.: MKT · Anúncio Meta)</td></tr>
+    <tr><td><b>Colaboradores</b></td><td>Número aproximado de pessoas no escritório</td></tr>
+    <tr><td><b>CNPJ · EMAIL FINAN</b></td><td>CNPJ e e-mail do financeiro do cliente</td></tr>
+    <tr><td><b>Produto · Segundo Produto</b></td><td>Assessoria, SaaS ou os dois</td></tr>
+    <tr><td><b>BlackList</b></td><td>Marcar só se a empresa não deve ser contatada</td></tr>
+    <tr><td><b>Contagem · Critério</b></td><td>Colunas de controle: não editar</td></tr>
+  </tbody></table></div>
+
+  <h2 id="fa-venda">2 · Registro da venda</h2>
+  <p>Planilha <b>Comercial 2026 &lt;&gt; Transacional &amp; SaaS</b>. Vaga de assessoria vai na aba <b>Transacional</b>; assinatura do Banco de Talentos, na aba <b>SAAS</b>.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Campo</th><th>Como preencher</th></tr></thead><tbody>
+    <tr><td><b>Mês · Data · Semana</b></td><td>Data da abertura da vaga e a semana do mês</td></tr>
+    <tr><td><b>Empresa · Cidade · Estado · Telefone · E-mail · Contato</b></td><td>Iguais ao cadastro da empresa</td></tr>
+    <tr><td><b>Origem · Sub Origem</b></td><td>Cliente Ativo, Mídias Sociais, Indicações, Email marketing, Ferramentas de Seleção, Eventos, Pesquisa Google, Portal Connectabil ou Outros</td></tr>
+    <tr><td><b>Esforço</b></td><td>Inside Sales (prospecção ou carteira) ou Roleta</td></tr>
+    <tr><td><b>Código vaga · Nível · Área</b></td><td>Código gerado na abertura da vaga</td></tr>
+    <tr><td><b>% VGS · Salário Médio · Honorários</b></td><td>Percentual do plano sobre o salário e o valor do honorário</td></tr>
+    <tr><td><b>Novo/Recorrente · Plano</b></td><td>Se é o primeiro negócio da empresa e o plano vendido</td></tr>
+    <tr><td><b>Inside Sales · Recrutador</b></td><td>Quem vendeu e quem vai trabalhar a vaga</td></tr>
+    <tr><td><b>Exceções Financeiras</b></td><td>Desconto, pacote, crédito ou condição fora do padrão</td></tr>
+    <tr><td><b>Campos de crédito</b></td><td>Preencher só quando a vaga virar crédito (valor, validade, se foi pago e formalizado)</td></tr>
+  </tbody></table></div>
+
+  <h2 id="fa-solic">3 · Solicitar o faturamento</h2>
+  <p>Planilha <b>Solicitação de Faturamento - 2026</b>, aba <b>Transacional</b>. Toda vaga aberta gera uma linha com <b>Referência = Abertura</b>.</p>
+  <ol class="steps">
+    <li><b class="t">Abra a vaga no transacional</b><p>Pegue código, empresa, estado, nível, área, salário, plano e recrutadora.</p></li>
+    <li><b class="t">Lance uma linha nova na aba Transacional</b><p>Preencha como na tabela abaixo. Na abertura, a coluna Candidato fica como "Abertura de Vaga".</p></li>
+    <li><b class="t">Escolha o fluxo de pagamento</b><p>Coloque em "% dessa cobrança" a parcela da abertura, conforme o fluxo acordado na proposta (veja <a href="#fa-pag">Fluxos de pagamento</a>).</p></li>
+    <li><b class="t">Confira os dados financeiros</b><p>Na aba <b>Sales: Informações p/ Financeiro</b>, inclua a empresa com CNPJ, telefone, e-mail e responsável, copiados do admin › empresa › Dados Financeiros.</p></li>
+    <li><b class="t">Registre exceções em Observações</b><p>Crédito do cliente, pacote com desconto, vencimento combinado, vaga com especialista externa ou qualquer combinação fora do padrão.</p></li>
+  </ol>
+  <div class="tw"><table class="stack"><thead><tr><th>Coluna</th><th>O que vai</th><th>Exemplo</th></tr></thead><tbody>
+    <tr><td><b>Mês · Data da Solicitação</b></td><td>Mês em número e data do pedido</td><td>12 · 23/12/2026</td></tr>
+    <tr><td><b>Empresa · Cod Vaga · Estado</b></td><td>Dados da vaga no transacional</td><td>Escritório Exemplo · 17630 · SP</td></tr>
+    <tr><td><b>Produto</b></td><td>Produto da vaga</td><td>Plus</td></tr>
+    <tr><td><b>Referência</b></td><td>Etapa cobrada: Abertura, Shortlist, Vaga Fechada, FastPass ou Crédito</td><td>Abertura</td></tr>
+    <tr><td><b>Nível · Área</b></td><td>Como no transacional</td><td>Analista · Fiscal</td></tr>
+    <tr><td><b>Candidato</b></td><td>Na abertura, "Abertura de Vaga"; no shortlist, os nomes enviados</td><td>Abertura de Vaga</td></tr>
+    <tr><td><b>Salário da vaga</b></td><td>Salário informado pelo cliente</td><td>R$ 4.750,00</td></tr>
+    <tr><td><b>% plano</b></td><td>Percentual do honorário sobre o salário, conforme a proposta</td><td>80%</td></tr>
+    <tr><td><b>Valor do honorário total</b></td><td>Salário × % plano</td><td>R$ 3.800,00</td></tr>
+    <tr><td><b>% dessa cobrança</b></td><td>Parcela do fluxo de pagamento desta etapa</td><td>50%</td></tr>
+    <tr><td><b>Honorários Faturamento</b></td><td>Honorário total × % dessa cobrança</td><td>R$ 1.900,00</td></tr>
+    <tr><td><b>Recrutadora</b></td><td>Quem trabalha a vaga</td><td>Isabelle</td></tr>
+    <tr><td><b>Observações</b></td><td>Exceções e combinações com o cliente</td><td>Cliente possui crédito</td></tr>
+    <tr><td><b>Faturado pelo Financeiro?</b></td><td>Preenchido pelo Financeiro</td><td>—</td></tr>
+  </tbody></table></div>
+  <p style="font-size:13px;color:var(--mut)">O exemplo usa valores ilustrativos.</p>
+
+  <h2 id="fa-fin">4 · Dados financeiros da empresa</h2>
+  <p>Aba <b>Sales: Informações p/ Financeiro</b>, na mesma planilha. Os dados vêm do admin: abra a empresa e vá em <b>Dados Financeiros</b>.</p>
+  <div class="grid">
+    <div class="card" style="border-top:4px solid var(--g)"><h3>CNPJ *</h3><p>Para emitir nota e boleto.</p></div>
+    <div class="card" style="border-top:4px solid var(--g)"><h3>Telefone *</h3><p>Contato de cobrança.</p></div>
+    <div class="card" style="border-top:4px solid var(--g)"><h3>E-mail *</h3><p>Para onde vão nota e boleto.</p></div>
+    <div class="card" style="border-top:4px solid var(--g)"><h3>Responsável *</h3><p>Quem responde pelo pagamento.</p></div>
+  </div>
+  <p>Também entram: Empresa, Data de Abertura e OBS / Exceções.</p>
+
+  <h2 id="fa-pag">5 · Fluxos de pagamento</h2>
+  <p>Cada etapa vira uma linha própria na solicitação, com a Referência e o percentual correspondentes. Use sempre o fluxo que está na proposta aceita pelo cliente.</p>
+  <style>.pf{display:grid;gap:10px;margin:14px 0}.pf>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px}.pf h3{margin:0 0 8px;font-size:15.5px}.pbar{display:flex;border-radius:8px;overflow:hidden;height:34px;font-size:12.5px;font-weight:700}.pbar span{display:grid;place-items:center;color:#fff;white-space:nowrap;padding:0 6px}.pf p{margin:8px 0 0;font-size:13.5px;color:var(--mut)}</style>
+  <div class="pf">
+    <div><h3>Padrão da assessoria</h3><div class="pbar"><span style="width:50%;background:#150F29">Abertura 50%</span><span style="width:50%;background:#07C86F;color:#150F29">Shortlist 50%</span></div><p>O fluxo mais usado: metade na abertura da vaga e metade no envio da shortlist.</p></div>
+    <div><h3>RecrutaSim+ (fluxo novo)</h3><div class="pbar"><span style="width:40%;background:#150F29">Abertura 40%</span><span style="width:30%;background:#610DAB">Shortlist 30%</span><span style="width:30%;background:#07C86F;color:#150F29">Fechamento 30%</span></div><p>Vagas estratégicas, com a última parcela na vaga fechada.</p></div>
+    <div><h3>Exceções</h3><p style="margin-top:0">Shortlist 50% + Vaga Fechada 50%, 100% no fechamento, pacotes com desconto ou uso de crédito. Só com combinação aprovada, sempre explicada em Observações. O FastPass entra como linha própria (Referência FastPass).</p></div>
+  </div>
+
+</section>
+
+<!-- ============ RD ============ -->
+<section class="pg" id="p-rd">
+  <div class="cover"></div>
+  <div class="ph"><h1>Regras do RD Station</h1><p>Como o lead entra, como registrar cada follow-up (FWP), quando marcar perda e qual origem escolher.</p>
+  <div class="meta"><span class="chip g">Operação</span><span class="chip">RD Station CRM</span><a class="chip" href="https://suellen-hub.github.io/Playbook-Sales---Connectabil/" target="_blank" rel="noopener">Playbook de Inside Sales</a></div></div>
+  <div class="toc"><a href="#rd-entrada">Entrada de leads</a><a href="#rd-campos">Campos</a><a href="#rd-fwp">Fluxo de FWP</a><a href="#rd-anot">Anotações</a><a href="#rd-perda">Motivos de perda</a><a href="#rd-origem">Origens</a><a href="#rd-roleta">Roleta</a></div>
+  <div class="callout"><b class="i">i</b><div><p>O RD Station Marketing está bloqueado; o RD CRM segue ativo. O CRM próprio da Connectabil está em desenvolvimento e deve substituir o RD CRM até o fim de janeiro de 2027. Estas regras continuam valendo na migração.</p></div></div>
+
+  <h2 id="rd-entrada">Para onde vai cada lead</h2>
+  <div class="tw"><table class="stack"><thead><tr><th>De onde vem</th><th>Funil</th><th>Responsável</th><th>Origem no RD</th></tr></thead><tbody>
+    <tr><td>Formulário de leads Meta (B2B)</td><td>Sales › Entrada</td><td>Automático: repetido, carteira ou rodízio Vanuza e Thalita (ver <a href="#automacao">Automação de leads</a>)</td><td>Meta Ads</td></tr>
+    <tr><td>LP Banco de Talentos</td><td>Sales › Entrada</td><td>Automático, no mesmo rodízio do Meta</td><td>Meta Ads</td></tr>
+    <tr><td>LP Contabilidade e Pessoas 2026</td><td>Entrada do Transacional</td><td>Rodízio Vanuza e Thalita</td><td>Pesquisa de Mercado 2026</td></tr>
+    <tr><td>E-mail marketing</td><td>Roleta › funil escolhido pela gestão</td><td>Definido na roleta</td><td>Email Marketing</td></tr>
+    <tr><td>Instagram (Claude)</td><td>Roleta</td><td>Definido na roleta</td><td>Leads Claude | Instagram</td></tr>
+    <tr><td>Varredura de vagas</td><td>Conforme carteira</td><td>Responsável da empresa no RD, ou roleta</td><td>Claude Research | Ferramentas de Seleção</td></tr>
+  </tbody></table></div>
+
+  <h2 id="rd-campos">Campos obrigatórios</h2>
+  <p>Sem eles, o lead é inválido para comissão e meta.</p>
+  <div class="two">
+    <div class="card"><h3>Obrigatórios (travam o funil)</h3><ul><li>Nome completo do contato (nunca "Responsável" ou "RH")</li><li>Nome da empresa</li><li>Origem do lead</li><li>Telefone com DDD</li><li>Produto de interesse</li><li>Etapa do funil</li></ul></div>
+    <div class="card"><h3>Importantes</h3><ul><li>E-mail</li><li>Porte da empresa</li><li>Cargo da vaga (assessoria)</li><li>Anotações de FWP</li><li>Data da próxima ação</li></ul></div>
+  </div>
+  <p><b>Etapas:</b> Novo lead › Em contato › Reunião agendada › Reunião realizada › Proposta enviada › Fechado.</p>
+
+  <h2 id="rd-fwp">Fluxo de FWP</h2>
+  <h3>Lead frio (sem reunião): 5 FWPs em até 21 dias</h3>
+  <style>.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}.tl div{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13.5px;border-top:4px solid var(--g)}.tl b{display:block;font-size:13px;color:var(--gt)}.tl strong{display:block;font-size:15px;margin:2px 0 4px}@media(max-width:760px){.tl{grid-template-columns:1fr 1fr}}@media(max-width:420px){.tl{grid-template-columns:1fr}}</style>
+  <div class="tl">
+    <div><b>Dia 0</b><strong>FWP 1</strong>Ligação obrigatória. Sem resposta: WhatsApp em até 10 min e e-mail no mesmo dia.</div>
+    <div><b>Dia 3</b><strong>FWP 2</strong>Ligação em outro horário e WhatsApp com abordagem diferente.</div>
+    <div><b>Dia 7</b><strong>FWP 3</strong>E-mail com conteúdo de valor (case, dado ou insight) e reforço no WhatsApp.</div>
+    <div><b>Dia 14</b><strong>FWP 4</strong>Última ligação e WhatsApp de encerramento, em tom respeitoso.</div>
+    <div style="border-top-color:#B3261E"><b style="color:var(--r)">Dia 21</b><strong>FWP 5</strong>Sem resposta: marcar Perdido com motivo e agendar reativação em 45 dias.</div>
+  </div>
+  <h3>Pós-reunião: 4 FWPs em até 14 dias</h3>
+  <ol class="steps">
+    <li><b class="t">Em até 30 min após a reunião</b><p>E-mail de formalização e confirmação no WhatsApp. Atualize etapa e data da proposta. Toda reunião termina com data de entrega da proposta e prazo de resposta do cliente.</p></li>
+    <li><b class="t">FWP 1</b><p>Proposta por e-mail com aviso no WhatsApp.</p></li>
+    <li><b class="t">FWP 2</b><p>Ligação na data de retorno combinada; sem resposta, lembrete leve no WhatsApp.</p></li>
+    <li><b class="t">FWP 3</b><p>3 dias após a data de retorno: ligação e WhatsApp com urgência leve.</p></li>
+    <li><b class="t">FWP 4</b><p>7 dias após a data de retorno: e-mail de encerramento e Perdido com motivo.</p></li>
+  </ol>
+  <h3>Reativação</h3>
+  <p>Perdido sem resposta volta em 45 dias, com outra pessoa do Inside Sales fazendo o contato (ligação, depois WhatsApp e e-mail). Cada ciclo dura 30 dias, no máximo 2 tentativas. Depois disso, o lead vai para nutrição automática.</p>
+  <div class="callout warn"><b class="i">!</b><div><p><b>Regras gerais:</b> nunca repita o mesmo texto; respeite os dias; qualifique em todo FWP; varie o horário das ligações (9h, depois 14h ou 17h). O CRM novo vai alertar após 4 dias sem FWP.</p></div></div>
+
+  <h2 id="rd-anot">Como anotar cada FWP</h2>
+  <p>Registre depois de todo contato, sempre neste formato:</p>
+  <div class="code"><button class="cp" data-copy>Copiar</button><span class="tx">[DATA] | [CANAL] | [RESULTADO] | [PRÓXIMO PASSO]
+Exemplo: 15/06 | Ligação | Não atendeu | WhatsApp enviado. Aguardar resposta até 18/06</span></div>
+
+  <h2 id="rd-perda">Motivos de perda</h2>
+  <p>Obrigatório ao marcar Perdido. Volume real no RD entre parênteses: mostra onde o funil mais vaza.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Motivo</th><th>Quando usar</th><th>Volume</th></tr></thead><tbody id="perdas"></tbody></table></div>
+
+  <h2 id="rd-origem">Origens do lead</h2>
+  <div class="callout no"><b class="i">×</b><div><p><b>79% das negociações do RD estão sem origem</b> (4.638 de 5.865). Sem origem, marketing não consegue provar o que gera venda. Se o lead veio por mais de um canal, escolha o que gerou o primeiro contato ativo.</p></div></div>
+  <div class="tw"><table class="stack"><thead><tr><th>Origem no RD</th><th>Quando usar</th><th>Conta como marketing?</th></tr></thead><tbody id="origens"></tbody></table></div>
+
+  <h2 id="rd-roleta">Regras da roleta</h2>
+  <ul>
+    <li>Todo lead passa pela gestão antes da roleta. A gestão decide quem recebe.</li>
+    <li>Cadastre no CRM no mesmo dia. Lead depois das 17h30: até 9h do próximo dia útil. Fim de semana: até segunda 9h.</li>
+    <li>Primeiro contato e registro no CRM em até 2 horas.</li>
+    <li>Sem cadastro no prazo, o lead é redistribuído e a comissão é perdida, sem recurso.</li>
+    <li>Com FWP ativo, ninguém mais fala com o lead. Confira o CRM antes.</li>
+    <li>Lead da roleta sem origem é registro inválido.</li>
+    <li>Sem avanço em 21 dias, o lead entra em rodízio automático.</li>
+    <li>Toda segunda: leads sem avanço na semana anterior, ou com última negociação há mais de 30 dias, são redistribuídos.</li>
+  </ul>
+  <p style="font-size:13px;color:var(--mut)">Origens mais frequentes na roleta: Email marketing (188), Mídias Sociais (145), Portal (25). Leads de Meta Ads aparecem na roleta como "Mídias Sociais".</p>
+</section>
+<!-- ============ ACESSOS ============ -->
+<section class="pg" id="p-acessos">
+  <div class="cover"></div>
+  <div class="ph"><h1>Acessos</h1><p>Ferramentas e fornecedores do marketing. As senhas ficam ocultas; clique para ver ou copiar. Novos acessos podem ser registrados no fim da página.</p>
+  <div class="meta"><span class="chip g">Operação</span><span class="chip">Uso interno</span></div></div>
+  <div class="callout no"><b class="i">!</b><div><p><b>Não compartilhe este playbook fora da Connectabil.</b> Não envie senhas por WhatsApp ou e-mail. Se alguém sair do time ou uma senha vazar, troque a senha e atualize o registro.</p></div></div>
+  <div class="tools"><input id="accq" type="search" placeholder="Buscar plataforma, login ou perfil" aria-label="Buscar acessos"></div>
+  <p style="font-size:13px;color:var(--mut)">Acessos marcados com <span class="tag w">Senha antiga · validar</span> vieram da planilha de senhas antigas do marketing: confirme se ainda funcionam e atualize pelo formulário abaixo.</p>
+  <div class="acc" id="acc"></div>
+  <p id="accnote" style="font-size:13px;color:var(--mut)"></p>
+
+  <h2 id="ac-novo">Registrar ou atualizar um acesso</h2>
+  <form class="card" id="accform">
+    <div class="fg"><label>Plataforma *<input name="plat" required></label><label>Marca<input name="marca" placeholder="Connectabil, GlórIA..."></label>
+    <label>Link<input name="link" type="url" placeholder="https://"></label><label>Login<input name="login"></label>
+    <label>Senha<input name="senha" type="text" autocomplete="off"></label><label>Data de atualização<input name="data" type="date"></label>
+    <label class="full">Observações<input name="obs"></label></div>
+    <input type="hidden" name="id">
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="submit" id="accsave">Salvar acesso</button><button class="btn ghost" type="button" id="acccancel" hidden>Cancelar edição</button></div>
+    <p class="dbmsg" id="accmsg"></p>
+  </form>
+</section>
+
+</main>
+</div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="lb" hidden><img alt=""></div>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1800)};
+const copy=async(v,label)=>{try{await navigator.clipboard.writeText(v);toast((label||'Copiado')+' ✓')}catch(e){toast('Não deu para copiar aqui. Selecione e copie.')}};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const br=d=>{if(!d)return'';const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d);return m?m[3]+'/'+m[2]+'/'+m[1]:d};
+const ICONS={"canva":{"hex":"00C4CC","path":"M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM6.962 7.68c.754 0 1.337.549 1.405 1.2.069.583-.171 1.097-.822 1.406-.343.171-.48.172-.549.069-.034-.069 0-.137.069-.206.617-.514.617-.926.548-1.508-.034-.378-.308-.618-.583-.618-1.2 0-2.914 2.674-2.674 4.629.103.754.549 1.646 1.509 1.646.308 0 .65-.103.96-.24.5-.264.799-.47 1.097-.8-.073-.885.704-2.046 1.851-2.046.515 0 .926.205.96.583.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378-.035-.206-.24-.274-.446-.274-.72 0-1.131.994-1.029 1.611.035.275.172.549.447.549.205 0 .514-.31.617-.755.068-.308.343-.514.583-.514.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651 0 .069.034.171.17.171.092 0 .436-.18.777-.459.117-.59.253-1.298.253-1.357.034-.24.137-.48.617-.48.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994.172 0 .309.102.309.274 0 .103 0 .274-.069.446-.137.377-.309.96-.412 1.474 0 .137.035.274.207.274.171 0 .685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202 0-.411.035-.754.104-.994.068-.274.411-.514.617-.514.103 0 .205.069.205.171 0 .035 0 .103-.034.137-.137.446-.24.857-.24 1.269 0 .24.034.582.102.788 0 .034.035.069.07.069.068 0 .548-.445.89-1.028-.308-.206-.48-.549-.48-.96 0-.72.446-1.097.858-1.097.343 0 .617.24.617.72 0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24.293.293 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74.48 0 .924.205.959.582.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172 0-.137.309-.068.274-.376-.034-.206-.24-.275-.446-.275-.686 0-1.13.891-1.028 1.611.034.275.171.583.445.583.206 0 .515-.308.652-.754.068-.274.343-.514.583-.514.103 0 .17.034.205.171 0 .069 0 .206-.137.652-.17.308-.171.48-.137.617.034.274.171.48.309.583.034.034.068.102.068.102 0 .069-.034.138-.137.138-.034 0-.068 0-.103-.035-.514-.205-.72-.548-.789-.891-.205.24-.445.377-.72.377-.445 0-.89-.411-.96-.926a1.609 1.609 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.896.896 0 0 1-.377.104c-.068 0-.171-.035-.205-.104-.095-.152-.156-.392-.193-.667-.481.527-1.145.805-1.453.805-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508-.308 0-.48-.172-.514-.412-.206.274-.445.412-.754.412-.352 0-.696-.24-.862-.593-.244.275-.523.553-.852.764-.48.309-1.028.549-1.68.549-.582 0-1.097-.309-1.371-.583-.412-.377-.651-.96-.686-1.509-.205-1.68.823-3.84 2.4-4.8.378-.205.755-.343 1.132-.343zm9.77 3.291c-.104 0-.172.172-.172.343 0 .274.137.583.309.755a1.74 1.74 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z","title":"Canva"},"prezi":{"hex":"3181FF","path":"M11.996 0c-.21 0-.42.005-.63.015l.134 2.547c.333-.02.66-.013.987 0L12.62.015A12.92 12.92 0 0011.996 0zm-1.89.148c-.413.067-.826.154-1.22.26l.667 2.467c.32-.086.64-.153.973-.206zm3.761 0l-.387 2.52c.334.054.66.12.974.207L15.1.408a12.652 12.652 0 00-1.233-.26zM7.699.795c-.393.154-.773.32-1.146.514l1.166 2.273c.294-.147.594-.28.894-.4zm8.608.007l-.92 2.38c.314.12.62.254.914.407l1.146-2.28c-.366-.187-.746-.36-1.14-.507zM5.46 1.935c-.353.227-.693.474-1.02.74l1.607 1.98c.26-.2.527-.4.807-.58zm13.062 0l-1.38 2.147c.28.18.547.374.8.58l1.62-1.973c-.333-.267-.68-.52-1.04-.754zm-6.528 1.56c-1.167 0-2.253.22-3.32.674a8.349 8.349 0 00-2.707 1.82 8.339 8.339 0 00-1.807 2.714c-.467 1.04-.674 2.14-.674 3.307 0 1.154.207 2.254.674 3.307a8.536 8.536 0 001.807 2.7 8.393 8.393 0 002.7 1.82 8.494 8.494 0 003.32.674 8.357 8.357 0 003.308-.673 8.748 8.748 0 002.714-1.82 8.462 8.462 0 001.806-2.7c.46-1.054.687-2.161.687-3.308a7.963 7.963 0 00-.68-3.307c-.413-1.04-1.04-1.934-1.807-2.714a8.633 8.633 0 00-2.713-1.82 8.358 8.358 0 00-3.308-.673zm8.495.027l-1.814 1.794c.234.24.46.487.674.753l1.98-1.62c-.26-.327-.547-.633-.84-.927zm-16.99.007c-.292.293-.566.6-.826.92l1.994 1.6c.2-.253.42-.493.653-.727zm8.489.667c1.066 0 2.073.193 3.033.606.947.4 1.76.96 2.474 1.68.72.72 1.28 1.548 1.68 2.474a7.7 7.7 0 01.627 3.054 7.67 7.67 0 01-.62 3.034c-.4.927-.96 1.76-1.68 2.48a7.748 7.748 0 01-2.474 1.68c-.96.4-1.967.607-3.034.607a7.848 7.848 0 01-3.033-.607c-.947-.4-1.76-.96-2.494-1.68a7.756 7.756 0 01-1.66-2.48 7.657 7.657 0 01-.607-3.034c0-1.073.193-2.08.607-3.054.386-.926.96-1.76 1.66-2.473a7.878 7.878 0 012.487-1.68 7.61 7.61 0 013.034-.607zm0 .686c-1.967 0-3.64.7-5.021 2.094-1.407 1.387-2.094 3.067-2.094 5.034 0 1.947.687 3.627 2.094 5 1.374 1.388 3.054 2.094 5.02 2.094 1.948 0 3.628-.706 5.021-2.093 1.394-1.374 2.074-3.054 2.074-5.001 0-1.967-.687-3.647-2.074-5.034-1.393-1.387-3.067-2.094-5.02-2.094zm10.074.587l-2.14 1.394c.187.273.347.56.494.853l2.273-1.167c-.187-.373-.4-.733-.627-1.08zm-20.136.007c-.226.353-.44.713-.633 1.093l2.274 1.16c.16-.306.326-.593.506-.873zm10.062.106c1.76 0 3.273.62 4.54 1.887 1.247 1.247 1.854 2.747 1.854 4.541 0 1.76-.607 3.274-1.854 4.52-1.26 1.248-2.78 1.868-4.54 1.868-1.774 0-3.294-.62-4.52-1.867-1.261-1.247-1.888-2.767-1.888-4.521 0-1.787.627-3.294 1.887-4.54 1.234-1.26 2.747-1.888 4.52-1.888zm0 .72c-1.567 0-2.927.547-4.04 1.66-1.121 1.121-1.661 2.461-1.661 4.041 0 1.567.54 2.907 1.66 4.028 1.12 1.12 2.474 1.68 4.04 1.68 1.58 0 2.908-.56 4.028-1.674 1.12-1.12 1.68-2.46 1.68-4.027 0-1.58-.56-2.927-1.68-4.04-1.12-1.12-2.44-1.667-4.027-1.667zM12 7.01c.086 0 .172.002.259.006 1.36.067 2.507.627 3.434 1.647.927 1.013 1.36 2.213 1.28 3.587-.047 1.387-.607 2.54-1.627 3.467-1.04.927-2.24 1.36-3.614 1.28-1.386-.08-2.54-.62-3.467-1.626-.913-1.04-1.34-2.234-1.28-3.628.08-1.373.62-2.527 1.66-3.447.944-.869 2.07-1.286 3.355-1.286zm11.2.68l-2.386.926c.12.3.22.614.306.934l2.467-.654c-.106-.413-.24-.813-.386-1.207zM.786 7.71c-.147.386-.28.78-.387 1.186l2.467.66c.087-.32.194-.633.307-.94zm11.222.133c-.16 0-.314.013-.467.026v8.262h.007c.14.033.3.033.46.033.16 0 .32 0 .46-.033h.006V7.869c-.153-.013-.306-.026-.466-.026zm-1.407.233a4.03 4.03 0 00-.927.467v6.907c.007.007.013.007.02.014.28.187.593.347.907.453zm2.814.007v7.841a3.978 3.978 0 00.926-.467v-6.9c-.293-.2-.6-.36-.926-.474zm-4.668 1.32a4.031 4.031 0 00-.907 2.594c0 .726.16 1.393.494 1.967.12.226.253.433.413.633zm6.521.013v5.174c.16-.193.294-.406.414-.613.32-.587.473-1.254.473-1.967 0-.987-.287-1.854-.887-2.594zm-15.129.707c-.06.414-.106.827-.126 1.247l2.547.133c.02-.333.053-.66.106-.987zm23.71 0l-2.52.4c.047.327.087.654.107.987v.007l2.547-.134v-.006c-.02-.427-.067-.84-.134-1.254zm-2.407 2.367c-.026.34-.06.674-.113 1l2.527.394c.067-.414.107-.834.133-1.26zm-18.876.013l-2.547.134c.02.42.067.827.127 1.227l2.52-.4a7.306 7.306 0 01-.1-.96zm18.563 1.947c-.087.32-.193.634-.307.94l2.387.914c.147-.393.28-.793.394-1.207zm-18.256.014l-2.467.653c.107.407.233.8.38 1.187l2.387-.9a12.78 12.78 0 01-.3-.94zm.7 1.827L1.3 17.458c.186.366.393.726.62 1.073l2.147-1.38c-.174-.274-.34-.56-.494-.86zm16.843.006a8.34 8.34 0 01-.494.854l2.14 1.393c.227-.353.44-.72.634-1.093zm-15.77 1.64l-1.98 1.614c.267.327.547.64.84.934l1.814-1.8a9.07 9.07 0 01-.673-.747zm14.683.014c-.2.26-.42.507-.654.733l1.8 1.807c.3-.3.58-.613.847-.94zm-13.276 1.4l-1.613 1.98c.327.267.667.514 1.02.74l1.4-2.133c-.28-.187-.546-.38-.807-.587zm11.882 0a8.39 8.39 0 01-.78.574l1.38 2.146c.354-.233.694-.48 1.02-.74zM7.706 20.425l-1.16 2.273c.373.187.76.36 1.153.514l.9-2.387a9.83 9.83 0 01-.893-.4zm8.588 0c-.293.146-.594.28-.9.393l.9 2.394c.4-.154.78-.327 1.16-.514zm-6.734.706l-.667 2.467c.4.107.807.194 1.22.26l.407-2.52a9.09 9.09 0 01-.96-.207zm4.887 0c-.32.087-.647.154-.973.207l.4 2.52a12.52 12.52 0 001.226-.26zm-2.94.307l-.147 2.547c.42.02.84.02 1.267 0l-.134-2.547c-.333.02-.66.02-.986 0Z","title":"Prezi"},"brevo":{"hex":"0B996E","path":"M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zM7.2 4.8h5.747c2.34 0 3.895 1.406 3.895 3.516 0 1.022-.348 1.862-1.09 2.588C17.189 11.812 18 13.22 18 14.785c0 2.86-2.64 5.016-6.164 5.016H7.199v-15zm2.085 1.952v5.537h.07c.233-.432.858-.796 2.249-1.226 2.039-.659 3.037-1.52 3.037-2.655 0-.998-.766-1.656-1.924-1.656H9.285zm4.87 5.266c-.766.385-1.67.748-2.76 1.11-1.229.387-2.11 1.386-2.11 2.407v2.315h2.365c2.387 0 4.149-1.34 4.149-3.155 0-1.067-.625-2.087-1.645-2.677z","title":"Brevo"},"adobe":{"hex":"FF0000","path":"M13.966 22.624l-1.69-4.281H8.122l3.892-9.144 5.662 13.425zM8.884 1.376H0v21.248zm15.116 0h-8.884L24 22.624Z","title":"Adobe"},"instagram":{"hex":"FF0069","path":"M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077","title":"Instagram"},"googledrive":{"hex":"4285F4","path":"M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z","title":"Google Drive"},"supabase":{"hex":"3FCF8E","path":"M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z","title":"Supabase"},"meta":{"hex":"0467DF","path":"M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z","title":"Meta"},"claude":{"hex":"D97757","path":"m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z","title":"Claude"},"googlesheets":{"hex":"34A853","path":"M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z","title":"Google Sheets"},"apollo":{"hex":"311C87","path":"M12,0C5.372,0 0,5.373 0,12 0,18.628 5.372,24 12,24 18.627,24 24,18.628 24,12A12.014,12.014 0 0 0 23.527,8.657 0.6,0.6 0 0 0 22.4,9.066H22.398C22.663,10.009 22.8,10.994 22.8,12A10.73,10.73 0 0 1 19.637,19.637 10.729,10.729 0 0 1 12,22.8 10.73,10.73 0 0 1 4.363,19.637 10.728,10.728 0 0 1 1.2,12 10.73,10.73 0 0 1 4.363,4.363 10.728,10.728 0 0 1 12,1.2C14.576,1.2 17.013,2.096 18.958,3.74A1.466,1.466 0 1 0 19.82,2.9 11.953,11.953 0 0 0 12,0ZM10.56,5.88 6.36,16.782H8.99L9.677,14.934H13.646L12.927,12.892H10.314L12.014,8.201 15.038,16.781H17.669L13.47,5.88Z","title":"Apollo GraphQL"},"tiktok":{"hex":"000000","path":"M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z","title":"TikTok"},"linkedin":{"hex":"0A66C2","path":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z","title":"LinkedIn"},"facebook":{"hex":"0866FF","path":"M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z","title":"Facebook"},"youtube":{"hex":"FF0000","path":"M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z","title":"YouTube"},"wordpress":{"hex":"21759B","path":"M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0","title":"WordPress"},"linktree":{"hex":"43E55E","path":"m13.73635 5.85251 4.00467-4.11665 2.3248 2.3808-4.20064 4.00466h5.9085v3.30473h-5.9365l4.22865 4.10766-2.3248 2.3338L12.0005 12.099l-5.74052 5.76852-2.3248-2.3248 4.22864-4.10766h-5.9375V8.12132h5.9085L3.93417 4.11666l2.3248-2.3808 4.00468 4.11665V0h3.4727zm-3.4727 10.30614h3.4727V24h-3.4727z","title":"Linktree"},"bitly":{"hex":"EE6123","path":"M13.055 21.26c-1.345.022-2.325-.41-2.386-1.585-.025-.44-.018-.91.002-1.192.137-1.716 1.333-2.95 2.53-3.19 1.482-.294 2.455.38 2.455 2.31 0 1.303-.36 3.618-2.59 3.657h-.016zM11.923 0C5.32 0 0 5.297 0 12.224c0 3.594 1.92 7.062 4.623 9.147.52.4 1.138.367 1.497.02.297-.285.272-.984-.285-1.475-2.16-1.886-3.652-4.76-3.652-7.635 0-5.15 4.58-9.49 9.74-9.49 6.28 0 9.636 5.102 9.636 9.43 0 2.65-1.29 5.84-3.626 7.874.015 0 .493-.942.493-2.784 0-3.13-1.976-4.836-4.28-4.836-1.663 0-2.667.598-3.34 1.152 0-1.272.045-3.652.045-3.652 0-1.572-.54-2.83-2.47-2.86-1.11-.015-1.932.493-2.44 1.647-.18.436-.12.916.254 1.125.3.18.81.046 1.046-.284.165-.21.254-.254.404-.24.24.03.257.405.257.66.014.193.193 2.903.088 9.865C7.98 21.798 9.493 24 13.1 24c1.56 0 2.756-.435 4.493-1.422C20.243 21.08 24 17.758 24 12.128 23.953 5.045 18.265 0 11.933 0","title":"Bitly"},"trello":{"hex":"0052CC","path":"M21.147 0H2.853A2.86 2.86 0 000 2.853v18.294A2.86 2.86 0 002.853 24h18.294A2.86 2.86 0 0024 21.147V2.853A2.86 2.86 0 0021.147 0zM10.34 17.287a.953.953 0 01-.953.953h-4a.954.954 0 01-.954-.953V5.38a.953.953 0 01.954-.953h4a.954.954 0 01.953.953zm9.233-5.467a.944.944 0 01-.953.947h-4a.947.947 0 01-.953-.947V5.38a.953.953 0 01.953-.953h4a.954.954 0 01.953.953z","title":"Trello"},"gmail":{"hex":"EA4335","path":"M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z","title":"Gmail"},"google":{"hex":"4285F4","path":"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z","title":"Google"},"adobelightroom":{"hex":"31A8FF","path":"M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-6.99 16.389c0 .051-.029.09-.06.121-.03.02-.06.029-.101.029H6.26c-.11 0-.16-.061-.16-.18V6.44c-.01-.07.04-.13.11-.14h2c.05-.01.11.03.11.08v8.43h4.62c.101 0 .131.049.11.14l-.29 1.739zm6.25-7.859v1.95c0 .08-.05.11-.16.11-.649-.04-1.3.08-1.89.34-.2.09-.39.21-.54.37v5.1c0 .1-.04.14-.13.14h-1.95c-.08.01-.15-.04-.16-.119V11.14c0-.24 0-.49-.01-.75s-.01-.52-.02-.78c-.01-.22-.03-.44-.061-.66-.01-.05.02-.1.07-.11.01-.01.02-.01.04 0h1.75c.1 0 .18.07.21.16.04.07.07.15.08.23.02.1.039.21.05.31.01.11.021.23.021.36.299-.35.66-.64 1.069-.86.46-.25.97-.37 1.49-.36.069-.01.13.04.14.11.001.01.001.02.001.04z","title":"Adobe Lightroom"},"indeed":{"hex":"003A9B","path":"M11.566 21.5633v-8.762c.2553.0231.5009.0346.758.0346 1.2225 0 2.3739-.3206 3.3506-.8928v9.6182c0 .8219-.1957 1.4287-.5757 1.8338-.378.4033-.8808.6049-1.491.6049-.6007 0-1.0766-.2016-1.468-.6183-.3781-.4032-.5739-1.01-.5739-1.8184zM11.589.5659c2.5447-.8929 5.4424-.8449 7.6186.987.405.3687.8673.8334 1.0515 1.3806.2207.6913-.7695-.073-.9057-.167-.71-.4532-1.4182-.8334-2.2127-1.0946C12.8614.3873 8.8122 2.709 6.2945 6.315c-1.0516 1.5939-1.7367 3.2721-2.299 5.1174-.0614.2017-.1094.4647-.2207.6413-.1113.2036-.048-.5453-.048-.5702.0845-.7623.2438-1.4997.4414-2.237C5.3292 5.3375 7.897 2.0655 11.5891.5658zm4.9281 7.0587c0 1.6686-1.353 3.0224-3.0205 3.0224-1.6677 0-3.0186-1.3538-3.0186-3.0224 0-1.6687 1.351-3.0224 3.0186-3.0224 1.6676 0 3.0205 1.3518 3.0205 3.0224Z","title":"Indeed"},"make":{"hex":"6D00CC","path":"M13.38 3.498c-.27 0-.511.19-.566.465L9.85 18.986a.578.578 0 0 0 .453.678l4.095.826a.58.58 0 0 0 .682-.455l2.963-15.021a.578.578 0 0 0-.453-.678l-4.096-.826a.589.589 0 0 0-.113-.012zm-5.876.098a.576.576 0 0 0-.516.318L.062 17.697a.575.575 0 0 0 .256.774l3.733 1.877a.578.578 0 0 0 .775-.258l6.926-13.781a.577.577 0 0 0-.256-.776L7.762 3.658a.571.571 0 0 0-.258-.062zm11.74.115a.576.576 0 0 0-.576.576v15.426c0 .318.258.578.576.578h4.178a.58.58 0 0 0 .578-.578V4.287a.578.578 0 0 0-.578-.576Z","title":"Make"}};
+const logo=(k,txt,bg)=>{const i=ICONS[k];if(i)return `<span class="lgo" style="background:#${i.hex}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="${i.path}"/></svg></span>`;return `<span class="lgo mono" style="background:${bg||'#150F29'}">${esc(txt||'?')}</span>`};
+
+/* CPL bars */
+const cpl=[['[B2B] Pesquisa de Mercado','B2B',6.86,72],['[B2B] SaaS - Agende Demo','B2B',26.25,99],['[B2B] jul-ago - Recrutamento','B2B',32.03,43],['[B2C] Patrocínio de Vaga','B2C',0.83,44],['[B2C] Analista a Líder · Captação · Quente','B2C',11.62,41],['RDD · Leads site','B2C',13.09,609],['[B2C] Analista a Líder · Captação · Frio','B2C',19.52,73],['[B2C] Analista a Líder · Carrinho · Quente','B2C',89.10,13]];
+const mx=Math.max(...cpl.map(c=>c[2]));
+$('#cplbars').innerHTML=cpl.map(c=>`<div class="bar"><div>${esc(c[0])}<small>${c[3]} leads</small></div><div><i class="${c[1]=='B2C'?'b':''}" style="width:${Math.max(2,c[2]/mx*100)}%"></i></div><b>R$ ${c[2].toFixed(2).replace('.',',')}</b></div>`).join('');
+
+/* Fit bars */
+const fit=[['Frequência de contratação',25],['Estrutura de R&S',15],['Urgência atual',15],['Porte',10],['Tipo de cargo',10],['Acesso ao decisor',10],['Capacidade de investimento',10],['Histórico com a Connectabil',5]];
+$('#fitbars').innerHTML=fit.map(f=>`<div class="bar"><div>${esc(f[0])}</div><div><i style="width:${f[1]*4}%"></i></div><b>${f[1]} pts</b></div>`).join('');
+
+/* Logos (brand) */
+const logos=[['logo-principal-fundo-claro.png','Principal · fundo claro','lt'],['logo-principal-fundo-escuro.png','Principal · fundo escuro','dk'],['logo-monocromatico-preto.png','Monocromático preto','lt'],['logo-monocromatico-branco.png','Monocromático branco','gr'],['simbolo-fundo-claro.png','Símbolo · fundo claro','lt sq'],['simbolo-fundo-escuro.png','Símbolo · fundo escuro','dk sq']];
+$('#logos').innerHTML=logos.map(l=>`<div class="lg"><div class="pv ${l[2]}"><img src="assets/${l[0]}" alt="${esc(l[1])}"></div><div class="ft"><span>${esc(l[1])}</span><button class="cp dl" data-f="${l[0]}">Baixar</button></div></div>`).join('');
+
+/* Downloads */
+let dls=null;
+(async()=>{try{dls=await window.claude?.use?.('downloads')}catch(e){}if(!dls){$$('.dl').forEach(b=>{const a=document.createElement('a');a.className='cp';a.href='assets/'+b.dataset.f;a.target='_blank';a.rel='noopener';a.textContent='Abrir arquivo';a.style.cssText='text-decoration:none;color:inherit;display:inline-flex;align-items:center';b.replaceWith(a)});const n=$('#dlnote');if(n)n.textContent='Os arquivos são PNG em alta resolução, com fundo transparente. Abra o arquivo e salve a imagem, ou pegue no Drive (pasta Brandbook).'}})();
+document.addEventListener('click',async e=>{const b=e.target.closest('button.dl');if(!b||!dls)return;const f=b.dataset.f;
+  try{const blob=await (await fetch('assets/'+f)).blob();await dls.save({filename:'connectabil-'+f,data:blob});toast('Arquivo salvo ✓')}catch(err){if(err&&err.code!=='declined')toast('Não foi possível baixar aqui.')}});
+
+/* Swatches */
+const sw=[['Verde Connectabil','#07C86F','7, 200, 111','97, 0, 45, 22','Principal · Bright Green C',1],['Roxo Connectabil','#610DAB','97, 13, 171','43, 92, 0, 33','Apoio · Medium Purple C'],['Navy','#150F29','21, 15, 41','49, 63, 0, 84','Secundária · fundos e textos'],['Navy médio','#342D49','52, 45, 73','','Shade'],['Cinza roxo','#746F85','116, 111, 133','','Shade · textos de apoio'],['Branco','#FFFFFF','255, 255, 255','0, 0, 0, 0','Respiro e fundo',1]];
+$('#swatches').innerHTML=sw.map(s=>`<div class="s"><div class="c${s[5]?' l':''}" style="background:${s[1]};${s[1]=='#FFFFFF'?'border-bottom:1px solid var(--line)':''}">${esc(s[0])}</div><div class="v">
+<button data-v="${s[1]}"><span>HEX</span>${s[1]}</button><button data-v="rgb(${s[2]})"><span>RGB</span>${s[2]}</button>${s[3]?`<button data-v="${s[3]}"><span>CMYK</span>${s[3]}</button>`:''}<small style="color:var(--mut);font-size:12px;padding:2px 2px 0">${esc(s[4])}</small></div></div>`).join('');
+$('#swatches').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b)copy(b.dataset.v,b.dataset.v+' copiado')});
+
+/* Copy blocks */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(b){copy(b.parentElement.querySelector('.tx').innerText.trim(),'Texto copiado');return}const c=e.target.closest('[data-copytext]');if(c)copy(c.dataset.copytext,'Link copiado')});
+
+/* Perdas */
+const P=[['Sem interesse','O contato disse claramente que não quer o serviço',1148],['Ghost — não deu mais retorno','Passou por todos os FWPs sem resposta',954],['Cliente não possui demanda no momento','Sem vaga agora; reativar em 60 dias',395],['Spam','Cadastro falso, teste ou sem sentido',186],['Cliente ativo','Já é cliente em andamento; não é negócio novo',90],['Telefone inválido','Número não existe ou é de outra pessoa',65],['Realizou processo interno','Contratou por conta própria',45],['Sem perfil financeiro','Não tem orçamento para o serviço',40],['Descontinuidade por motivos internos','Reestruturação ou congelamento de vagas',19],['Outro Nicho','Vaga ou empresa fora de contabilidade e finanças',13],['Optou por outra empresa','Fechou com concorrente',10],['Lead curioso / apenas pesquisando','Só queria entender preço ou serviço',9],['Blacklist','Na lista de não contato',8],['CS Churn','Cliente cancelou no pós-venda',4],['Recebeu uma indicação','Preencheu a vaga por indicação',3],['Experiência anterior negativa - Recusa de contato','Pediu para não ser contatado por experiência ruim',2]];
+$('#perdas').innerHTML=P.map(p=>`<tr><td><b>${esc(p[0])}</b></td><td>${esc(p[1])}</td><td class="n">${p[2].toLocaleString('pt-BR')}</td></tr>`).join('');
+
+/* Origens */
+const O=[['Meta Ads','Formulário ou LP de campanha Meta','Sim'],['Busca Paga | Facebook Ads','Campanhas pagas antigas (mesmo canal do Meta Ads)','Sim'],['Email Marketing','Respondeu ou clicou em disparo do Connectabil Mail','Sim'],['Leads Claude | Instagram','Lead vindo do Instagram','Sim'],['Orgânica | Busca Google','Achou a Connectabil no Google','Sim'],['Pesquisa de Mercado 2026','LP do estudo Contabilidade e Pessoas 2026','Sim'],['Tráfego Direto','Entrou direto no site','Sim'],['Eventos','Lives, eventos e feiras','Sim'],['Central de Leads','Cadastro na central de leads do site','Sim'],['Claude Research | Ferramentas de Seleção','Varredura de vagas abertas','Prospecção'],['Prospecção (IS)','Prospecção ativa do Inside Sales','Não'],['Leads Cloud','Base de leads comprada ou importada','Não'],['Indicação','Indicado por cliente ou parceiro (IndicaSIM)','Não'],['Cliente Ativo','Nova negociação de quem já é cliente','Não'],['Cross-Sell','Venda de outro produto para cliente','Não'],['Sites de Recrutamento','Contato vindo de portais de vagas','Não']];
+$('#origens').innerHTML=O.map(o=>`<tr><td><b>${esc(o[0])}</b></td><td>${esc(o[1])}</td><td>${o[2]=='Sim'?'<span class="chip g">Sim</span>':`<span class="chip">${esc(o[2])}</span>`}</td></tr>`).join('');
+
+/* Conectores */
+const C=[['claude','Claude','Pesquisa na web','Varredura de vagas abertas em Catho, Indeed, InfoJobs e LinkedIn.','Ativo'],[null,'Apollo.io','Prospecção','Empresas por sinal de contratação, decisores e contatos.','Conectado','AP','#F2C200'],[null,'Mailerfind','E-mail','Busca, validação e enriquecimento de e-mails; cold e-mail.','Conectado','MF','#4F46E5'],[null,'Linked Helper','LinkedIn','Automação de conexões e mensagens no LinkedIn.','Ver acessos','LH','#0A66C2'],['googledrive','Google Drive','Arquivos','Planilhas de prospecção e arquivos da marca.','Conectado'],['supabase','Supabase','Dados','Base do Dashboard Comercial: RD, roleta, Meta Ads e Instagram.','Conectado'],[null,'Windsor.ai','Dados','Dados de Meta Ads e Instagram para relatórios.','Reconectar conta Meta','W','#1F2937'],['canva','Canva','Design','Peças rápidas e templates.','Reconectar']];
+$('#conns').innerHTML=C.map(c=>`<div class="vc">${logo(c[0],c[5],c[6])}<div><b>${esc(c[1])}</b><small>${esc(c[2])}</small><p>${esc(c[3])}</p><span class="chip ${/Conectado|Ativo/.test(c[4])?'g':''}">${esc(c[4])}</span></div></div>`).join('');
+
+/* ========== DB ========== */
+let db=null;const dbReady=(async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}return db})();
+const dbMsg=(el,m)=>{if(el)el.textContent=m};
+
+/* Acessos */
+const G1='Ferramentas de marketing',G2='Redes sociais',G3='Comercial e recrutamento',G4='Contas Google e e-mail',G5='Fiscal',G6='Pastas do Drive';
+const OLD='Planilha de senhas antigas';
+const A0=[
+[G1,'canva','Canva','Connectabil','https://www.canva.com/pt_br/','marketing@connectabil.com','Connectabil2026','Pode convidar colaboradores com e-mail corporativo',''],
+[G1,'prezi','Prezi','Connectabil','https://prezi.com/login/','marketing@connectabil.com','Connectabil2026','',''],
+[G1,'adobe','Adobe Stock','Connectabil','https://stock.adobe.com/','marketing@connectabil.com','connect25#C','Banco de imagens',''],
+[G1,null,'CapCut Pro','Connectabil','','vitoria@connectabil.com','Connectabil2026*','',OLD,'CC','#000000'],
+[G1,null,'mLabs','Connectabil','https://www.mlabs.com.br/','marketing@connectabil.com','Connectabil2@26','Agendamento de posts',OLD,'mL','#5B2BE0'],
+[G1,'bitly','Bitly','Connectabil','https://bitly.com/','yasmin@connectabil.com','connect25#C','Encurtador de links',OLD],
+[G1,'linktree','Linktree','Connectabil','https://linktr.ee/','connectabilrh · marketing@connectabil.com','connect25#@2','',OLD],
+[G1,'linktree','Linktree','Vitória','https://linktr.ee/','vitoriadosim','123connectabil','',OLD],
+[G1,null,'Respondi.app','Connectabil','https://respondi.app/dash','marketing@connectabil.com','Connectabil2@26','Formulários','','R','#6D28D9'],
+[G1,'brevo','Brevo','Connectabil','https://www.brevo.com/pt/','vitoria.oliveira@connectabil.com','123connect','',''],
+[G1,null,'Mensagex','Comercial','https://mensagex.com.br/','comercial@connectabil.com','connect25#@2','Disparo de mensagens',OLD,'MX','#0E7490'],
+[G1,null,'Mensagex','Marketing','https://mensagex.com.br/s/home','marketing@connectabil.com','connect25#C','Disparo de mensagens',OLD,'MX','#0E7490'],
+[G1,null,'Zap Contábil','Connectabil','https://zapcontabil.com/','aline@connectabil.com','zap@2022','','','ZC','#128C7E'],
+[G1,null,'Linked Helper','Connectabil','https://www.linkedhelper.com/pt/','thais@connectabil.com','connect25#@2','Automação no LinkedIn',OLD,'LH','#0A66C2'],
+[G1,'make','Make','Marketing','https://www.make.com/login','growth@connectabil.com','Connectabil@2027','Automações e integrações',''],
+[G1,'wordpress','Blog Connectabil','Connectabil','http://blog.connectabil.com/wp-admin','beatriz','123connect','Painel WordPress',OLD],
+[G2,'instagram','Instagram','Connectabil','https://www.instagram.com/','Connectabil','Mudar123**','',OLD],
+[G2,'instagram','Instagram','GlórIA','https://www.instagram.com/gloriadaconnectabil/','contato@connectabil.com','2027@Connectabil','Perfil @gloriadaconnectabil',''],
+[G2,'meta','Meta Business (Gerenciador de Negócios)','Connectabil','https://business.facebook.com/','','','A pessoa precisa ser convidada como administradora da conta da Connectabil, com o próprio perfil','',],
+[G2,'facebook','Facebook','Connectabil','https://www.facebook.com/?locale=pt_BR','contato@connectabil.com','Mudar123*','',OLD],
+[G2,'facebook','Facebook pessoa física','Conta comercial','https://www.facebook.com/','marketing@connectabil.com','X&XAgbQmGM*L2eR<','Perfil para vincular a conta comercial',OLD],
+[G2,'facebook','Facebook pessoa física','Senha alternativa','https://www.facebook.com/','marketing@connectabil.com','Mudar123*','Segunda senha registrada; validar qual está em uso',OLD],
+[G2,'linkedin','LinkedIn','Connectabil','https://www.linkedin.com/','comercial@connectabil.com','mudar123*','',OLD],
+[G2,'youtube','YouTube','Connectabil','https://www.youtube.com/','beatriz@connectabil.com','123mudar*','',OLD],
+[G2,'tiktok','TikTok','Connectabil','https://www.tiktok.com/pt-BR/','beatriz@connectabil.com','Mudar@123','',OLD],
+[G3,null,'Catho','Empresa','https://www.catho.com.br/','vitoria.oliveira@connectabil.com','vitoria867514','',OLD,'Ca','#E4002B'],
+[G3,null,'RD Station CRM','Connectabil','https://crm.rdstation.com/','','','Acesso mediante autorização: o login é o e-mail corporativo da própria pessoa','','RD','#19C1CE'],
+[G3,'indeed','Indeed','Connectabil','https://www.indeed.com.br/','recrutamento@connectabil.com','mudar123','',OLD],
+[G3,null,'Reclame Aqui','Connectabil','https://www.reclameaqui.com.br/','connectabilrh','connect25#C$','',OLD,'RA','#7FBA00'],
+[G3,null,'Api4com','Telefonia','https://app.api4com.com/login','vitoria@connectabil.com','Connectabil@123','',OLD,'A4','#111827'],
+[G4,'google','Google Marketing','Connectabil','','marketing@connectabil.com','connect25#@','',OLD],
+[G4,'gmail','Gmail Beatriz','Connectabil','https://mail.google.com/','beatriz@connectabil.com','beatrizmkt123','',OLD],
+[G5,null,'Nota Fiscal (Prefeitura SP)','Connectabil','https://nfe.prefeitura.sp.gov.br/login.aspx','20.800.279/0001-03','Thais312','Emissão de NF-e',OLD,'NF','#374151'],];
+const GR=[G1,G2,G3,G4,G5,G6,'Registrados pelo time'];
+const base=A0.map((a,i)=>({key:'b'+i,grp:a[0],ico:a[1],plat:a[2],marca:a[3],link:a[4],login:a[5],senha:a[6],obs:a[7],orig:a[8],mono:a[9],bg:a[10],data:''}));
+let extra=[];
+const guess=p=>{const k=(p||'').toLowerCase().replace(/[^a-z]/g,'');return ICONS[k]?k:(/insta/.test(k)?'instagram':/adobe/.test(k)?'adobe':/canva/.test(k)?'canva':/meta|facebook/.test(k)?'facebook':/drive/.test(k)?'googledrive':/linkedin/.test(k)?'linkedin':null)};
+const initials=p=>(p||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const accRow=(a,i)=>{const u=safeUrl(a.link);return `<div class="ac">${a.ico||guess(a.plat)?logo(a.ico||guess(a.plat)):logo(null,a.mono||initials(a.plat),a.bg||'#342D49')}<div><h3>${esc(a.plat)}${a.marca?` <span class="tag">${esc(a.marca)}</span>`:''}${a.id?' <span class="tag g">Registrado no playbook</span>':''}${a.orig?' <span class="tag w">Senha antiga · validar</span>':''}</h3><small>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,''))}</a>`:''}${a.obs?(u?' · ':'')+esc(a.obs):''}${a.data?' · atualizado em '+esc(br(a.data)):''}</small></div>
+<div class="f">${a.login?`<span>${esc(a.login)}</span><button class="cp" data-i="${i}" data-w="login">Copiar</button>`:'<span style="color:var(--mut)">—</span>'}</div>
+<div class="f">${a.senha?`<span class="pw" id="pw${i}">••••••••</span><button class="cp" data-s="${i}">Ver</button><button class="cp" data-i="${i}" data-w="senha">Copiar</button>`:(/convid|autoriza/i.test(a.obs||'')?'<span class="tag p">Acesso individual por convite</span>':'<span style="color:var(--mut)">—</span>')}${a.id?`<button class="cp" data-ed="${i}">Editar</button><button class="cp" data-del="${i}">Excluir</button>`:''}</div></div>`};
+const drawAcc=()=>{const rows=[...base,...extra.map(x=>({...x,grp:'Registrados pelo time'}))];const q=($('#accq')?.value||'').toLowerCase().trim();
+  const out=GR.map(g=>{const it=rows.map((a,i)=>[a,i]).filter(([a])=>a.grp===g&&(!q||[a.plat,a.marca,a.login,a.obs].join(' ').toLowerCase().includes(q)));return it.length?`<h3 class="accg">${esc(g)} <span class="chip">${it.length}</span></h3>`+it.map(([a,i])=>accRow(a,i)).join(''):''}).join('');
+  $('#acc').innerHTML=out||'<p>Nenhum acesso encontrado.</p>'};
+$('#accq').addEventListener('input',drawAcc);
+drawAcc();
+$('#acc').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const rows=[...base,...extra];
+  if(b.dataset.s){const i=+b.dataset.s,el=$('#pw'+i),on=b.textContent=='Ver';el.textContent=on?rows[i].senha:'••••••••';b.textContent=on?'Ocultar':'Ver'}
+  if(b.dataset.i){const a=rows[+b.dataset.i];copy(a[b.dataset.w],b.dataset.w=='senha'?'Senha copiada':'Login copiado')}
+  if(b.dataset.ed){const a=rows[+b.dataset.ed],f=$('#accform');['plat','marca','link','login','senha','data','obs','id'].forEach(k=>f.elements[k].value=a[k]||'');$('#acccancel').hidden=false;$('#accsave').textContent='Salvar alterações';f.scrollIntoView({behavior:'smooth'})}
+  if(b.dataset.del){const a=rows[+b.dataset.del];if(b.dataset.armed){try{await db.collection('acessos').doc(a.id).delete();toast('Acesso excluído')}catch(err){toast('Não foi possível excluir.')}}else{b.dataset.armed='1';b.textContent='Confirmar exclusão';setTimeout(()=>{b.textContent='Excluir';delete b.dataset.armed},4000)}}});
+const resetAcc=()=>{const f=$('#accform');f.reset();f.elements.id.value='';f.elements.data.value=today();$('#acccancel').hidden=true;$('#accsave').textContent='Salvar acesso'};
+$('#accform').elements.data.value=today();
+$('#acccancel').addEventListener('click',resetAcc);
+$('#accform').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=$('#accmsg');if(!db){dbMsg(m,'O registro só funciona com o playbook aberto no Claude, com sua conta Connectabil.');return}
+  const d={};['plat','marca','link','login','senha','data','obs'].forEach(k=>d[k]=f.elements[k].value.trim());if(!d.plat)return;
+  try{const id=f.elements.id.value;if(id)await db.collection('acessos').doc(id).set(d);else await db.collection('acessos').add(d);toast('Acesso salvo ✓');resetAcc();dbMsg(m,'')}catch(err){dbMsg(m,err&&err.code==='invalid_argument'?'Seu nível de acesso ao playbook não permite editar. Peça acesso de Contribuidor.':'Não foi possível salvar agora. Tente de novo.')}});
+
+/* Carteira (RD CRM) */
+let CR=[],CF=[],ctab='Todas',lim=50;
+const CTN=['id','nome','resp','uf','cid','ct','tel','mail','porte','g','a','p','cri','atu'];
+const ctRows=()=>ctab==='Todas'?CR:CR.filter(r=>r.resp===ctab);
+const sit=r=>r.g>0?'c':r.a>0?'n':'s';
+const filt=()=>{const q=$('#ctq').value.toLowerCase().trim(),uf=$('#ctuf').value,st=$('#ctsit').value;return ctRows().filter(r=>(!uf||r.uf===uf)&&(!st||sit(r)===st)&&(!q||[r.nome,r.ct,r.cid,r.tel,r.mail].join(' ').toLowerCase().includes(q)))};
+const fillSel=()=>{const ufs=[...new Set(ctRows().map(r=>r.uf).filter(Boolean))].sort(),u=$('#ctuf').value;$('#ctuf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(x=>`<option${x===u?' selected':''}>${esc(x)}</option>`).join('')};
+const drawTabs=()=>{const c={};CR.forEach(r=>c[r.resp]=(c[r.resp]||0)+1);const ks=Object.keys(c).sort((a,b)=>c[b]-c[a]);
+  $('#cttabs').innerHTML=[['Todas',CR.length],...ks.map(k=>[k,c[k]])].map(([k,n])=>`<button role="tab" aria-selected="${k===ctab}" data-c="${esc(k)}">${esc(k)}<small>${n.toLocaleString('pt-BR')}</small></button>`).join('')};
+const drawCt=()=>{const rs=filt();$('#ctinfo').textContent=CR.length?`${rs.length.toLocaleString('pt-BR')} empresas${rs.length>lim?` · mostrando ${lim}`:''}`:$('#ctinfo').textContent;
+  if(!CR.length)return;
+  $('#ctTable tbody').innerHTML=rs.slice(0,lim).map(r=>{const t=sit(r);return `<tr><td><b>${esc(r.nome)}</b> ${t==='c'?'<span class="tag g">Já comprou</span>':t==='n'?'<span class="tag p">Negociação aberta</span>':''}${r.porte?`<br><small style="color:var(--mut)">Porte: ${esc(r.porte)}</small>`:''}<br><a href="https://crm.rdstation.com/app/organizations/${encodeURIComponent(r.id)}" target="_blank" rel="noopener" style="font-size:12px">Abrir no RD</a></td><td>${r.resp==='Sem responsável'?'<span class="tag r">Sem responsável</span>':esc(r.resp)}</td><td>${esc(r.ct)}</td><td>${esc(r.tel)}</td><td style="overflow-wrap:anywhere">${esc(r.mail)}</td><td>${esc([r.cid,r.uf].filter(Boolean).join(' / '))}</td><td style="white-space:nowrap">${r.g} ganha${r.g==1?'':'s'} · ${r.a} aberta${r.a==1?'':'s'} · ${r.p} perdida${r.p==1?'':'s'}</td></tr>`}).join('')||'<tr><td colspan="7">Nenhuma empresa encontrada.</td></tr>';
+  $('#ctmore').hidden=rs.length<=lim};
+$('#cttabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ctab=b.dataset.c;lim=50;$('#ctuf').value='';drawTabs();fillSel();drawCt()});
+['ctq','ctuf','ctsit'].forEach(id=>$('#'+id).addEventListener('input',()=>{lim=50;drawCt()}));
+$('#ctmore').addEventListener('click',()=>{lim+=100;drawCt()});
+$('#ctinfo').textContent='Carregando empresas do RD...';
+const loadCarteira=docs=>{const by={};docs.forEach(x=>by[x.id]=x.data());const m=by.meta;if(!m)return;
+  const rows=[];for(let i=0;i<m.partes;i++){const p=by['p'+i];if(!p)return;rows.push(...p.rows)}
+  const ix=(m.campos||[]).reduce((o,k,i)=>(o[k]=i,o),{});const g=(r,k)=>r[ix[k]];
+  CR=rows.map(r=>({id:g(r,'id'),nome:g(r,'nome')||'(sem nome)',resp:g(r,'responsavel')||'Sem responsável',uf:g(r,'uf')||'',cid:g(r,'cidade')||'',ct:g(r,'contato')||'',tel:g(r,'telefone')||'',mail:g(r,'email')||'',porte:g(r,'porte')||'',g:+g(r,'g')||0,a:+g(r,'a')||0,p:+g(r,'p')||0}));
+  $('#ctsync').textContent='Lista de '+(m.sincronizado_em||'').split(' ')[0];$('#ctsync').title='Última leitura do RD: '+(m.sincronizado_em||'');
+  if(!CR.some(r=>r.resp===ctab))ctab='Todas';drawTabs();fillSel();drawCt()};
+const csvEsc=v=>{v=String(v??'');return /[;"\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+$('#ctcsv').addEventListener('click',async()=>{const rs=filt();const h=['Empresa','Responsável','Contato','Telefone','E-mail','Cidade','Estado','Porte','Negociações ganhas','Negociações abertas','Negociações perdidas','ID no RD'];
+  const csv='\ufeff'+[h.join(';'),...rs.map(r=>[r.nome,r.resp,r.ct,r.tel,r.mail,r.cid,r.uf,r.porte,r.g,r.a,r.p,r.id].map(csvEsc).join(';'))].join('\n');
+  const fn='carteira-rd-'+(ctab==='Todas'?'todas':ctab.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,'-'))+'.csv';
+  if(dls){try{await dls.save({filename:fn,data:csv});toast('CSV salvo ✓')}catch(err){if(err&&err.code!=='declined')toast('Não foi possível baixar aqui.')}}else copy(csv,'CSV copiado')});
+
+/* DB subscriptions */
+dbReady.then(d=>{
+  if(!d){$('#accnote').textContent='Para registrar novos acessos, abra o playbook no Claude com sua conta Connectabil.';$('#ctinfo').textContent='A carteira do RD só carrega com o playbook aberto no Claude, com sua conta Connectabil.';$('#ctsync').textContent='Indisponível fora do Claude';return}
+  const tm=setTimeout(()=>{$('#accnote').textContent='Os registros salvos pelo time ainda não carregaram. Podem estar desatualizados.'},10000);
+  d.collection('acessos').onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(tm);$('#accnote').textContent=''}extra=s.docs.map(x=>({...x.data(),id:x.id})).sort((a,b)=>String(a.plat).localeCompare(String(b.plat)));drawAcc()},()=>{clearTimeout(tm);$('#accnote').textContent='Não foi possível carregar os acessos registrados.'});
+  d.collection('carteira_rd').onSnapshot(s=>loadCarteira(s.docs),()=>{$('#ctinfo').textContent='Não foi possível carregar a carteira do RD.'});
+});
+
+/* Routing */
+const pages=['inicio','meta-ads','email','leads','brandbook','gloria','onepage','social','icps','carteiras','automacao','faturamento','rd','acessos'];
+const sub={};$$('main h2[id]').forEach(h=>{sub[h.id]=h.closest('.pg').id.slice(2)});
+const side=$('#side'),menu=$('#menu');
+const go=()=>{let h=location.hash.slice(1)||'inicio',target=null;if(sub[h]){target=h;h=sub[h]}if(!pages.includes(h))h='inicio';
+  $$('.pg').forEach(p=>p.classList.toggle('on',p.id=='p-'+h));
+  $$('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+h));
+  if(target)document.getElementById(target).scrollIntoView();else window.scrollTo(0,0);
+  side.classList.remove('open');menu.setAttribute('aria-expanded','false')};
+menu.addEventListener('click',()=>{const o=side.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+document.addEventListener('click',e=>{if(side.classList.contains('open')&&!e.target.closest('#side')&&!e.target.closest('#menu')){side.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+window.addEventListener('hashchange',go);go();
+
+/* Sidebar search */
+$('#q').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim();$$('nav a').forEach(a=>{a.style.display=!q||(a.textContent+' '+a.dataset.k).toLowerCase().includes(q)?'':'none'});$$('.ng').forEach(g=>{g.style.display=[...g.querySelectorAll('a')].some(a=>a.style.display!='none')?'':'none'})});
+$('#q').addEventListener('keydown',e=>{if(e.key=='Enter'){const a=$$('nav a').find(a=>a.style.display!='none');if(a)location.hash=a.getAttribute('href')}});
+
+/* Lightbox for prints */
+document.addEventListener('click',e=>{const im=e.target.closest('.shot img');if(!im)return;const lb=$('#lb');lb.querySelector('img').src=im.src;lb.querySelector('img').alt=im.alt;lb.hidden=false});
+$('#lb').addEventListener('click',()=>{$('#lb').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#lb').hidden=true});
+}
+</script>
+</body>
+</html>
